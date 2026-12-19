@@ -157,6 +157,7 @@
   vingt-quatre liens de groupes de la page Contribute mènent à la page Discussions
 - 19 décembre : le dépôt est servi à l'adresse `github.com/rstpier/DipolarString2` ; les liens du
   site suivent. L'édition V2.11, scellée, cite encore l'adresse précédente
+- 19 décembre : le domaine `dipolarstrings.org` est rattaché à ce dépôt
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 
