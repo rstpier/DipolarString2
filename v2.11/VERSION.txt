@@ -1,0 +1,17 @@
+Package label: DS V2.11 (erratum edition, incremental)
+Scientific manuscript revision: V2.11 (erratum edition of V2.10)
+Edition date: 2026-11-21
+Package freeze date: 2026-11-22
+Zenodo: not deposited (author's decision, 2026-11-22); the Zenodo record remains V2.10
+(concept DOI 10.5281/zenodo.21196098). This edition is distributed through the repository only.
+Supersedes: V2.10 (v2.10/, 2026-09-07)
+
+Scope: this package carries the V2.10 manuscript with the erratum E1-E12 applied in
+place, the itemized erratum (ERRATUM.md), the companion note of negative results,
+and the figures the manuscript includes. Scripts, data and historical archives are
+unchanged from V2.9.2 (v2.9/); the evidence scripts of the erratum live in
+matter/redraw/ and matter/rebuild/ and are re-run by verification/verify_v2_11.py.
+
+Revision of 2026-11-22: classical references added to the companion note and to
+erratum item E6 (alpha_1 = -8 is the standard value for stratified theories of
+gravity: Ni 1972; Nordtvedt and Will 1972); checksums regenerated.

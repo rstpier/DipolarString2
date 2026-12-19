@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "This erratum edition is not deposited on Zenodo; cite the repository. The V2.10 manuscript it corrects is Zenodo concept record 10.5281/zenodo.21196098."
+title: "Dipolar String Model: V2.11 erratum edition (incremental package)"
+type: software
+authors:
+  - family-names: "St-Pierre"
+    given-names: "R."
+version: "2.11"
+date-released: "2026-11-22"
+url: "https://github.com/rstpier/DipolarString/tree/main/v2.11"
+license: "CC-BY-4.0 AND MIT"
+repository-code: "https://github.com/rstpier/DipolarString"
