@@ -155,6 +155,8 @@
   « The string is a transmission line »
 - 19 décembre : sur le site, le bloc de commentaires est rattaché aux Discussions du dépôt, et les
   vingt-quatre liens de groupes de la page Contribute mènent à la page Discussions
+- 19 décembre : le dépôt est servi à l'adresse `github.com/rstpier/DipolarString2` ; les liens du
+  site suivent. L'édition V2.11, scellée, cite encore l'adresse précédente
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 
