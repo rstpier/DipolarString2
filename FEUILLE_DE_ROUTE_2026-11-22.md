@@ -340,7 +340,7 @@ nouvelle. R140 et R141 restent au dossier ; rien n'est acheté ni monté. Ce che
 littérature à 2 % ? Un pair humain a-t-il lu au moins un de tes calculs ? Trois oui : on continue sur B3 ou C2.
 Moins de deux : on reste au socle et à la lecture, qui se suffisent.
 
-**Ma recommandation est celle donnée en conversation** : A pour la culture, B comme premier projet, parce qu'il part de ce
+**Recommandation** : A pour la culture, B comme premier projet, parce qu'il part de ce
 qui a survécu de la CD et qu'il traite des cordes que la nature fabrique réellement. C est le chemin où ton métier
 pèse le plus ; si au bout du socle le banc d'essai t'attire davantage que les tables du PDG, c'est celui-là qu'il
 faut prendre, et il n'y aura rien à regretter.
