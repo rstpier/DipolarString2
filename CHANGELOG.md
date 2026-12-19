@@ -153,6 +153,8 @@
 - 19 décembre : le site s'ouvre sur un sommaire de ce qui tient aujourd'hui. Décision du même jour :
   son titre, « The vacuum is a matched line », qui annonçait l'image d'origine, devient
   « The string is a transmission line »
+- 19 décembre : sur le site, le bloc de commentaires est rattaché aux Discussions du dépôt, et les
+  vingt-quatre liens de groupes de la page Contribute mènent à la page Discussions
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 
