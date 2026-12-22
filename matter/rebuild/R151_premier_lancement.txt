@@ -1,0 +1,113 @@
+Ecart de 31 MeV -- la regle publiee de la demi-largeur appliquee a l'ajustement du dossier
+
+A. Controle : l'ajustement de R137 refait par import
+    38 etats, neuf familles, tous les etats pesant autant : alpha' = 0.8864 +- 0.0106 GeV^-2, sqrt(sigma) = 423.7 +- 2.5 MeV
+    l'erreur est la dispersion de l'ajustement autour du modele ; les erreurs et les largeurs du PDG n'y entrent pas
+    contre reseau, tension publiee 445 +- 6.7 MeV : 2.97 ecarts types
+    contre reseau, forme d'une corde (R139) 455 +- 8.0 MeV : 3.73 ecarts types
+
+B. L'ajustement a la demi-largeur
+  B1. Masses et largeurs du PDG 2026, lues a la source (MeV) ; poids de chaque etat dans l'equation (4)
+      famille  J  etat            masse            largeur          Gamma M (GeV^2)  origine
+      pi/b     1  b1(1235)       1229.500 +-  3.200   142.0 +-   9.0       1.746e-01   table de synthese des mesons
+      pi/b     2  pi2(1670)      1670.600 +-  2.900   258.0 +-   9.0       4.310e-01   table de synthese des mesons ; masse +2,9 -1,2 ; largeur +8 -9
+      pi/b     3  b3(2030)       2032.000 +- 12.000   117.0 +-  11.0       2.377e-01   fiche Further States ; une seule mesure (ANISOVICH 02)
+      pi/b     4  pi4(2250)      2250.000 +- 15.000   215.0 +-  25.0       4.837e-01   fiche Further States ; une seule mesure (ANISOVICH 01F)
+      rho/a    1  rho(770)        775.260 +-  0.230   147.4 +-   0.8       1.143e-01   table de synthese des mesons ; rho neutre, Breit-Wigner
+      rho/a    2  a2(1320)       1318.200 +-  0.600   107.0 +-   5.0       1.410e-01   table de synthese des mesons
+      rho/a    3  rho3(1690)     1688.800 +-  2.100   161.0 +-  10.0       2.719e-01   table de synthese des mesons
+      rho/a    4  a4(1970)       1967.000 +- 16.000   324.0 +-  18.0       6.373e-01   table de synthese des mesons ; largeur +15 -18
+      rho/a    5  rho5(2350)     2330.000 +- 35.000   400.0 +- 100.0       9.320e-01   fiche rho5(2350) ; seule mesure retenue (ALDE 95)
+      rho/a    6  a6(2450)       2450.000 +- 130.000   400.0 +- 250.0       9.800e-01   fiche Further States ; une seule mesure (CLELAND 82B)
+      eta/h    0  eta(548)        547.862 +-  0.017   0.00131 +- 0.00005    7.177e-07   table de synthese des mesons ; largeur 1,31 +- 0,05 keV
+      eta/h    1  h1(1170)       1166.000 +-  6.000   375.0 +-  35.0       4.372e-01   table de synthese des mesons
+      eta/h    2  eta2(1645)     1617.000 +-  5.000   181.0 +-  11.0       2.927e-01   table de synthese des mesons
+      eta/h    3  h3(2025)       2025.000 +- 20.000   145.0 +-  30.0       2.936e-01   fiche Further States ; une seule mesure (ANISOVICH 02B)
+      eta/h    4  eta4(2330)     2328.000 +- 38.000   240.0 +-  90.0       5.587e-01   fiche Further States ; une seule mesure (ANISOVICH 00J)
+      omega/f  1  omega(782)      782.660 +-  0.130     8.7 +-   0.1       6.793e-03   table de synthese des mesons
+      omega/f  2  f2(1270)       1275.400 +-  0.800   186.6 +-   2.8       2.380e-01   table de synthese des mesons ; Breit-Wigner ; largeur +2,8 -2,2
+      omega/f  3  omega3(1670)   1667.000 +-  4.000   168.0 +-  10.0       2.801e-01   table de synthese des mesons
+      omega/f  4  f4(2050)       2018.000 +- 11.000   237.0 +-  18.0       4.783e-01   table de synthese des mesons
+      omega/f  5  omega5(2250)   2250.000 +- 70.000   320.0 +-  95.0       7.200e-01   fiche Further States ; une seule entree (BUGG 04)
+      omega/f  6  f6(2510)       2470.000 +- 50.000   260.0 +-  40.0       6.422e-01   fiche f6(2510) ; moyenne du PDG
+      21 etats ; masses identiques a celles de R137 : oui ; aucune largeur citee de memoire
+      etats tres etroits, qui ancrent leur famille : eta(548) (Gamma M = 7.2e-07 GeV^2), omega(782) (Gamma M = 6.8e-03 GeV^2)
+      etats dont le PDG n'a qu'une mesure, sans moyenne : b3(2030), pi4(2250), rho5(2350), a6(2450), h3(2025), eta4(2330), omega5(2250)
+
+  B2. Controle du minimiseur : extremites sans masse, solution exacte de la regression ponderee
+      exacte   : beta = 1.172395 +- 0.041414 GeV^2
+      numerique: beta = 1.172395 + 0.041414 - 0.041414 GeV^2 (Delta chi2 = 1, ordonnees reajustees)
+      -> le minimiseur et la regle Delta chi2 = 1 redonnent la solution exacte : oui
+
+  B3. Controle contre la source : droite simple, famille par famille, poids de la demi-largeur
+      pi/b     : beta = 1.258 +- 0.122 GeV^2 ; non comparable : la trajectoire de la source part du pion
+      rho/a    : beta = 1.124 +- 0.096 GeV^2 ; source, table I : 1.19(10) ; difference -0.066
+      eta/h    : beta = 1.240 +- 0.069 GeV^2 ; source, table I : 1.22(10) ; difference +0.020
+      omega/f  : beta = 1.100 +- 0.071 GeV^2 ; source, table I : 1.09(11) ; difference +0.010
+      les masses et largeurs ont bouge depuis l'edition 2011 qu'emploie la source (a4 : 1996 puis 1967 MeV)
+      -> les trois pentes comparables tombent dans l'erreur publiee par la source : oui
+
+  B4. Le modele du dossier (extremites de 60 MeV), equation (4), 21 etats
+      alpha' = 0.8633 + 0.0317 - 0.0296 GeV^-2 ; chi2 = 4.28 pour 16 degres de liberte (0.27 par degre)
+      sqrt(sigma) = 429.4 + 7.5 - 7.7 MeV ; demi-largeur de l'intervalle : 7.6 MeV
+      profil du chi2 en fonction de la pente : 0.70 : 47.6 ; 0.75 : 22.4 ; 0.80 : 9.3 ; 0.84 : 4.9 ; 0.88 : 4.6 ; 0.92 : 7.3 ; 0.96 : 12.3 ; 1.00 : 19.1 ; 1.05 : 29.4 ; 1.10 : 41.1
+      ordonnees et part de chaque famille dans le chi2 : pi/b -0.322 (0.92) ; rho/a +0.556 (0.46) ; eta/h -0.217 (1.60) ; omega/f +0.522 (1.31)
+      etat par etat : masse mesuree, masse du modele, ecart en MeV, ecart en barres de demi-largeur
+        pi/b     b1(1235)       1229.50   1267.73    +38.23   +0.55
+        pi/b     pi2(1670)      1670.60   1666.49     -4.11   -0.03
+        pi/b     b3(2030)       2032.00   1985.92    -46.08   -0.78
+        pi/b     pi4(2250)      2250.00   2260.27    +10.27   +0.10
+        rho/a    rho(770)        775.26    756.05    -19.21   -0.26
+        rho/a    a2(1320)       1318.20   1322.92     +4.72   +0.09
+        rho/a    rho3(1690)     1688.80   1708.68    +19.88   +0.25
+        rho/a    a4(1970)       1967.00   2021.38    +54.38   +0.34
+        rho/a    rho5(2350)     2330.00   2291.46    -38.54   -0.19
+        rho/a    a6(2450)       2450.00   2532.70    +82.70   +0.42
+        eta/h    eta(548)        547.86    547.86     +0.00   +0.00
+        eta/h    h1(1170)       1166.00   1218.56    +52.56   +0.29
+        eta/h    eta2(1645)     1617.00   1629.57    +12.57   +0.14
+        eta/h    h3(2025)       2025.00   1955.10    -69.90   -0.95
+        eta/h    eta4(2330)     2328.00   2233.27    -94.73   -0.77
+        omega/f  omega(782)      782.66    782.47     -0.19   -0.04
+        omega/f  f2(1270)       1275.40   1337.96    +62.56   +0.69
+        omega/f  omega3(1670)   1667.00   1720.30    +53.30   +0.64
+        omega/f  f4(2050)       2018.00   2031.20    +13.20   +0.11
+        omega/f  omega5(2250)   2250.00   2300.12    +50.12   +0.32
+        omega/f  f6(2510)       2470.00   2540.53    +70.53   +0.55
+      plus grand ecart : h3(2025), -0.95 barre
+
+C. Ecart au reseau, erreurs ajoutees en quadrature
+    reseau, tension publiee            445 +- 6.7 MeV : +15.6 MeV, 1.55 ecarts types (demi-largeur de l'intervalle : 1.54 ; autre cote : 1.53)
+    reseau, forme d'une corde (R139)   455 +- 8.0 MeV : +25.6 MeV, 2.33 ecarts types (demi-largeur de l'intervalle : 2.32 ; autre cote : 2.31)
+    pour information, thermodynamique des hadrons (R143) 467 +- 4 MeV : +37.6 MeV, 4.41 ecarts types
+    controle par le profil complet (minimum de Delta chi2 des spectres + ecart au reseau au carre) : 1.55 et 2.34
+
+D. Verdict selon les seuils de CRITERE.md
+    1.55 contre 445 et 2.33 contre 455 -> ni sous 2 des deux cotes ni au-dessus de 3 des deux cotes : non tranche
+    meme lecture avec la demi-largeur de l'intervalle : non tranche ; avec l'autre cote : non tranche
+    le verdict depend-il du cote d'erreur retenu ? non
+    aucune largeur n'etant citee de memoire, le verdict n'est donne qu'une fois
+
+E. Sensibilites annoncees dans CRITERE.md, sans valeur de verdict
+    (a) memes 21 etats, ancienne mesure d'ecart (poids egaux, erreur de dispersion) : alpha' = 0.8853 +- 0.0154, sqrt(sigma) = 424.0 +- 3.7 MeV ; 2.75 et 3.52 ecarts types
+    (b) variante en masse de la note 2 : alpha' = 0.8612 + 0.0314 - 0.0296, sqrt(sigma) = 429.9 + 7.6 - 7.6 MeV, chi2 = 4.28 ; 1.49 et 2.28 ecarts types
+    (c) pente publiee par la source, beta = 1,16(4) GeV^2, droite simple : sqrt(sigma) = 429.7 +- 7.4 MeV ; 1.53 et 2.32 ecarts types
+    effet du choix des etats seul, de 38 a 21 : 423.7 -> 424.0 MeV ; effet des poids seuls, sur 21 etats : 424.0 -> 429.4 MeV
+    l'erreur passe de +- 2.5 (dispersion, 38 etats) a + 7.5 - 7.7 MeV (demi-largeurs, 21 etats)
+
+Verdict : ni sous 2 des deux cotes ni au-dessus de 3 des deux cotes : non tranche.
+Avec la regle publiee de la demi-largeur, la tension des 21 etats legers vaut 429.4 + 7.5 - 7.7 MeV :
+l'ecart au reseau est de 1.55 ecart type contre 445 +- 6,7 MeV et de 2.33 contre 455 +- 8 MeV.
+Aucun nombre de la CD n'entre dans ce calcul.
+
+Bilan :
+  [PASS] A. R137 refait par import : 38 etats, sqrt(sigma) = 423,7 +- 2,5 MeV: 423.73 +- 2.53 MeV
+  [PASS] B1. 21 etats, masses identiques a R137, 21 largeurs lues a la source, aucune de memoire: 21 etats ; 7 sans moyenne du PDG
+  [PASS] B2. minimiseur controle : pente a mieux que 1e-6 et erreur a mieux que 1e-4 de la solution exacte (extremites sans masse): beta = 1.172395 contre 1.172395 ; erreur 0.041414 contre 0.041414
+  [PASS] B3. regle appliquee comme la source : pentes de rho/a, eta/h et omega/f a moins d'une erreur publiee de la table I: rho/a 1.124 ; eta/h 1.240 ; omega/f 1.100
+  [PASS] B4. ajustement a la demi-largeur : minimum unique sur le profil, 16 degres de liberte, ancres reproduites: alpha' = 0.8633 + 0.0317 - 0.0296 ; sqrt(sigma) = 429.4 + 7.5 - 7.7 MeV ; chi2 = 4.28
+  [PASS] C. ecarts calcules contre 445 +- 6,7 et 455 +- 8 MeV ; controle par le profil complet a moins de 0,3 du calcul en quadrature: 1.55 et 2.33 ecarts types ; profil complet 1.55 et 2.34
+  [PASS] D. verdict tire mecaniquement des seuils ecrits d'avance: non tranche (1.55 et 2.33) ; stable selon le cote d'erreur : oui
+  [PASS] E. trois sensibilites calculees : ancienne mesure sur 21 etats, variante en masse, pente publiee: (a) 424.0 +- 3.7 ; (b) 429.9 + 7.6 - 7.6 ; (c) 429.7 +- 7.4 MeV
+
+RESULT: 8/8 PASS; 0 FAIL

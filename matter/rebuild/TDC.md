@@ -403,6 +403,7 @@ brisure publiées, retrouvées à 1,211 et 1,336 fm.
   à 1,3 fm. Le profil publié de R138 en donne 93 et 91 % : il est trop lent.
 - **Le critère, écrit avant.** Écart de 31 MeV, 3,65 écarts types pour un seuil de 3 : franchi. Avec l'enveloppe des
   familles du côté des spectres : 2,97, juste sous le seuil.
+  Contrôle du 22 décembre (R151, §14) : avec la règle publiée de la demi-largeur, 1,55 et 2,33 écarts types.
 - **Limites.** Un modèle publié et non des points ; une seule maille, sans limite du continu ; corde tournante classique
   du côté des spectres.
 
@@ -411,6 +412,7 @@ ouverte, B3, pour laquelle la CD n'apporte aucun nombre. La seule piste publiée
 pas pour la corde tournante (R138). B2 est fait (R139) : les deux tensions diffèrent de 31 MeV, à 3,65 écarts types
 selon le critère écrit et 2,97 avec le budget le plus prudent. Le chemin B a ses trois calculs ; la note courte que la
 feuille de route prévoit pour un tel écart, et la suite, sont des décisions de l'auteur.
+Depuis le 22 décembre (R151, §14) cet écart n'est plus présenté comme établi.
 
 ## 14. Suite
 
@@ -434,6 +436,17 @@ de la corde à quatre dimensions, T_H = √(3σ/2π). Les mêmes auteurs notent 
 295 MeV. Deux calculs sur réseau, de deux grandeurs différentes, sont donc du même côté (455 ± 8 et 467 ± 4 MeV), et
 les masses mesurées de l'autre (424 ± 2,5 MeV) : l'écart n'est pas propre au potentiel statique. Réserves : l'erreur
 de 3 MeV est celle d'un ajustement ; la relation est celle d'une corde libre. La CD n'y apporte toujours aucun nombre.
+
+**État de B3 après le contrôle du 22 décembre (R151, `ds_half_width_rule.py`, 8/8).** Critère écrit avant le calcul
+(`R151_CRITERE.md`) : sous 2 écarts types contre les deux valeurs du réseau, l'écart est expliqué par l'incertitude
+propre des masses des résonances ; au-dessus de 3 contre les deux, il tient ; sinon il est dit non tranché. Publications
+(`R151_PUBLICATIONS.md`) : l'écart est connu, admis à 5 ou 10 % près depuis 1998, visible dans trois publications,
+expliqué avec des nombres dans aucune de celles qui ont été lues. Calcul : avec la règle publiée de la demi-largeur, sur
+les 21 états légers sans étrangeté, la tension des spectres vaut 429,4 (+7,5 −7,7) MeV, à 1,55 écart type de 445 ±
+6,7 MeV et à 2,33 de 455 ± 8. **Non tranché : l'écart n'est ni établi ni expliqué.** La réponse à B3 dépend de
+l'incertitude qu'on donne à la masse d'une résonance : 3,65 écarts types avec la dispersion de l'ajustement, 2,33 avec
+la moitié des largeurs. La CD n'y apporte toujours aucun nombre ; la note courte et la suite restent des décisions de
+l'auteur.
 
 ## 15. Position, vitesse, accélération et cadence (énoncé du 13 décembre, R144)
 
@@ -603,4 +616,4 @@ E. Wigner, Ann. Math. 40, 149 (1939) ; L. H. Thomas, Nature 117, 514 (1926) ; H.
 E. Witten, Nucl. Phys. B 311, 46 (1988), pour le groupe à trois dimensions ; J. Maldacena et H. Ooguri, J. Math. Phys.
 42, 2929 (2001), pour le compte 3 + 3 + 4. *Pour R143, lus à la source le 13 décembre :* arXiv:2603.28668v2 en entier ; résumés de arXiv:2601.22902,
 arXiv:2612.14072, arXiv:2611.37914, arXiv:2612.15661, arXiv:2612.07430, arXiv:2611.34836. *Lus à la source le 22 novembre (R136) :* arXiv:1402.5603,
-arXiv:2403.00754, arXiv:1901.10280. *Pour R138 :* arXiv:1901.10280, éq. 51 à 54, relues à la source. *Pour R139 :* arXiv:2403.00754, éq. 6 et table 4, relues à la source ; de mémoire, à vérifier : J. F. Arvis, Phys. Lett. B 127, 106 (1983).
+arXiv:2403.00754, arXiv:1901.10280. *Pour R138 :* arXiv:1901.10280, éq. 51 à 54, relues à la source. *Pour R139 :* arXiv:2403.00754, éq. 6 et table 4, relues à la source ; de mémoire, à vérifier : J. F. Arvis, Phys. Lett. B 127, 106 (1983). *Pour R151, lus à la source le 19 décembre :* P. Masjuan, E. Ruiz Arriola et W. Broniowski, Phys. Rev. D 85, 094006 (2012), arXiv:1203.4782 ; les vingt-quatre autres sources sont listées dans `R151_PUBLICATIONS.md`.

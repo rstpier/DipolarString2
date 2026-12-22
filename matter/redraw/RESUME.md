@@ -1,7 +1,7 @@
-# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R150)
+# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R151)
 
 Tout ce qui suit est calculé par des scripts (`matter/scripts/`, `matter/redraw/`), chacun avec
-des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R150).
+des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R151).
 Verdicts : **dérivé** (sort des règles de la base sans nombre réglé), **conditionnel** (dépend
 d'une lecture non tranchée), **coïncidence** (nombre juste, sans mécanisme), **exclu**.
 
@@ -347,6 +347,8 @@ contre 423,7 ± 2,5 pour les spectres : écart de 31 MeV, 3,65 écarts types, au
 avec l'enveloppe des familles du côté des spectres. La base, 430,3 MeV, est entre les deux, compatible avec aucune. Le
 même modèle montre que le fil ne se détend pas lentement : son niveau le plus bas tire à 96 % à 1,0 fm et à 16 % à
 1,3 fm. Aucun nombre de la CD n'entre dans ce calcul.
+Contrôle du 22 décembre (R151, plus bas) : avec la règle publiée de la demi-largeur cet écart vaut 1,55 et 2,33 écarts
+types ; il n'est plus présenté comme établi.
 Décision (27 novembre 2026) : lancer sans attendre la simulation, premier pas du chemin C de la feuille de
 route. R140 : une échelle de bobines et de condensateurs dont un front mobile abaisse la capacité ; une petite
 onde plus lente que le front ne peut pas le traverser, c'est un horizon, et elle est convertie en deux raies. La
@@ -375,7 +377,7 @@ d'origine, le vide comme réseau de lignes accordées, est fermée par trois mes
 l'électron ponctuel. Relue comme corde, la CD ne garde aucun nombre propre : en dix dimensions un cas de la théorie des
 cordes, en quatre la corde effective des hadrons avec la tension du réseau ; une lecture, pas une théorie. Le travail
 laisse une méthode, quatorze résultats négatifs et un écart de 31 MeV entre deux tensions du fil des hadrons, qui ne
-doit rien à la CD. Les 95 scripts qui tournent sans bibliothèque externe ont été relancés : tous passent ; 41 demandent
+doit rien à la CD (lecture revue en R151). Les 95 scripts qui tournent sans bibliothèque externe ont été relancés : tous passent ; 41 demandent
 numpy ou scipy. Aucun énoncé nouveau, aucune découverte.
 R143 : seconde moitié de la mise à jour, la revue de ce que d'autres ont publié du 21 novembre au 13 décembre, par 53
 recherches datées dans les résumés d'arXiv. Aucun critère du dossier ne bouge : rien sur la non-linéarité du vide,
@@ -448,8 +450,22 @@ dit rien du X(2370), de spin 0 et de parité négative, qui correspond au troisi
 l'identification est contestée (sept prépublications sur treize depuis juillet) : ce n'est pas un quatrième témoin.
 Sur le réseau la pente de la trajectoire des boules de glu vaut 0,37 ± 0,02 fois celle d'une corde ouverte, pour ½
 attendu d'une corde fermée libre. Aucun critère ne bouge.
+Contrôle de l'écart de 31 MeV (calcul du 19 décembre 2026, inscrit le 22), critère écrit avant le calcul : sous 2 écarts
+types contre les deux valeurs du réseau l'écart est expliqué par l'incertitude propre des masses des résonances,
+au-dessus de 3 contre les deux il tient, sinon il est dit non tranché. R151 : les publications d'abord. Vingt articles
+lus en texte complet et cinq en résumé : l'imprécision de 5 à 10 % d'une tension tirée d'une pente est écrite depuis
+1998, l'écart se voit dans trois publications sans y être traité, et aucune source lue ne l'explique avec des nombres.
+Le calcul ensuite : la règle publiée qui prend pour incertitude de la masse d'une résonance la moitié de sa largeur
+(Masjuan, Ruiz Arriola et Broniowski 2012), appliquée telle quelle aux 21 états légers sans étrangeté avec le modèle de
+R136 et R137. La tension des spectres devient 429,4 (+7,5 −7,7) MeV : la valeur remonte de 5 à 6 MeV et son incertitude
+triple. Écart au réseau : 1,55 écart type contre 445 ± 6,7 MeV, 2,33 contre 455 ± 8. Non tranché, quel que soit le côté
+d'erreur retenu. Le verdict de R139 était conditionnel au budget d'erreur des spectres : le dossier ne présente plus cet
+écart comme établi. Il reste une différence de 5 à 7 %, connue et non expliquée, dont la signification dépend de
+l'incertitude qu'on donne à la masse d'une résonance. La valeur de la base, retirée en R134, retrouve la lecture de
+R133 : ni confirmée ni exclue. Aucun nombre de la CD n'entre dans l'ajustement ; pas de découverte.
 L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan,
-R143 une revue de publications, R144 à R149 l'examen de six énoncés, R150 celui d'une question sur la corde fermée.
+R143 une revue de publications, R144 à R149 l'examen de six énoncés, R150 celui d'une question sur la corde fermée,
+R151 un contrôle de l'écart de R139.
 
 Passe de cohérence (R71–R75) : cinq points examinés, trois fermés, un devenu une décision, un ouvert.
 
@@ -555,11 +571,11 @@ Ce qui reste vraiment :
 
 ## 7. Fichiers
 
-- `matter/redraw/BASE.md` : les énoncés R1–R150 et leurs conséquences calculées, avec trois bilans
+- `matter/redraw/BASE.md` : les énoncés R1–R151 et leurs conséquences calculées, avec trois bilans
   (R20, R31, R49) et la passe de cohérence R71–R75.
 - `matter/redraw/*.py` : 118 scripts (tous PASS, sauf `ring_form_factor.py`, 4/5 : l'échec du critère de R100 est le résultat), un par étape ; `matter/scripts/` : la phase
   précédente (holonomie, Faddeev, impédance du proton, topologie) ; `matter/rebuild/` : la reconstruction de
-  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R150, vingt-sept scripts).
+  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R151, vingt-huit scripts).
 - `matter/OPEN_PROBLEMS.md`, `matter/CONSTRAINTS.md` : l'état des problèmes ouverts et des
   contraintes.
 - `matter/redraw/HADRONS.md` : le secteur hadronique consolidé (R109) : entrées, règles, chaîne,

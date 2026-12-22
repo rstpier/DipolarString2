@@ -229,6 +229,14 @@ de la corde à quatre dimensions √σ = 467 ± 4 MeV. Deux calculs sur réseau,
 côté (455 ± 8 et 467 ± 4 MeV), les masses mesurées de l'autre (424 ± 2,5 MeV). La question B3 devient : pourquoi les
 spectres demandent-ils une tension plus basse que ces deux calculs ? La note courte reste une décision de l'auteur.
 
+**État après R151 (22 décembre 2026, calcul du 19).** Le critère d'arrêt de ce chemin demandait de chercher si la
+réponse à B3 est déjà publiée. Lecture de vingt-cinq sources : l'écart est connu, admis à 5 ou 10 % près depuis 1998, et
+aucune source lue ne l'explique avec des nombres. Un calcul, avec son critère écrit avant : la règle publiée de la
+demi-largeur donne pour les spectres 429,4 (+7,5 −7,7) MeV sur les 21 états légers sans étrangeté, à 1,55 et 2,33 écarts
+types des deux valeurs du réseau. Non tranché : avec cette règle, aucun des deux résultats que ce chemin comptait, un
+écart établi à plus de 3σ avec son budget d'erreur ou une réconciliation chiffrée, n'est atteint. L'écart de R139 n'est
+plus présenté comme établi. La note courte et la suite du chemin restent des décisions de l'auteur.
+
 ---
 
 ## 6. Chemin C — la gravité analogue sur ligne de transmission

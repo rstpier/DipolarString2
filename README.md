@@ -49,7 +49,7 @@ releases.
 > 3.0 (R137). The one published mechanism for that gap, a relaxation of the string by pair creation, does not reduce
 > it when applied to the rotating string: 2.9 to 3.0 standard deviations (R138). Fitted with the form of a string, the
 > published lattice potential gives 455 ± 8 MeV, 31 MeV above the spectroscopic tension: 3.65 standard deviations, 2.97
-> with the most cautious error budget; the base value lies between the two (R139). On 27 November the first step of
+> with the most cautious error budget; the base value lies between the two (R139; see R151 below). On 27 November the first step of
 > another path of the roadmap was taken, an analogue horizon simulated on a transmission line (R140), which says
 > nothing about the vacuum or the framework. A simulation of the finite bench (R141) corrects the loss estimate of
 > R140 and finds that the law would be read at the 10 % level only with selected parts. This is not a discovery, and
@@ -70,8 +70,14 @@ releases.
 > while a bridge of space between entangled particles remains a published, unmeasured conjecture. The same day the
 > glueball candidate X(2370) reported by BESIII, a closed string in the string picture, was examined (R150): it is the
 > hadron string of the record closed on itself, a closed chain of dipoles with no free end and hence no pole and no
-> net moment; the closed loop of R120 matches the lightest lattice glueball at 4 % only as a coincidence of scale. No
-> new claim is made. See
+> net moment; the closed loop of R120 matches the lightest lattice glueball at 4 % only as a coincidence of scale. On
+> 22 December the gap of R139 was checked against a criterion written beforehand (R151). The literature knows it and
+> does not explain it: a 5 to 10 % imprecision of a tension read from a Regge slope has been accepted since 1998, and
+> no source that was read accounts for the difference with numbers. With the published rule that takes half the
+> width of a resonance as the uncertainty of its mass, applied to the 21 light non-strange states, the spectroscopic
+> tension is 429.4 (+7.5 −7.7) MeV: 1.55 standard deviations below 445 ± 6.7 MeV and 2.33 below 455 ± 8. Not settled
+> by the thresholds written beforehand (below 2 against both: explained; above 3 against both: it holds), so the gap
+> is no longer presented as established. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

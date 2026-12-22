@@ -3724,6 +3724,8 @@ chiffrée dans ce cadre : les deux tensions diffèrent de 7 %, soit 15 % sur la 
 la CD n'entre dans ce calcul. La feuille de route compte un tel écart comme un résultat qui vaut une note courte ;
 l'écrire, la montrer, et la suite du chemin B sont des décisions de l'auteur. Limites : B2 est fait sur un modèle
 publié et non sur des points ; une seule maille ; erreurs de l'article reprises sans leur matrice de corrélation.
+Note du 22 décembre 2026 : la condition de ce verdict, le budget d'erreur des spectres, est examinée en R151 ; avec la
+règle publiée de la demi-largeur l'écart vaut 1,55 et 2,33 écarts types et n'est plus présenté comme établi.
 
 **Décision (27 novembre 2026) : le premier pas du chemin C.** Deux suites distinctes étaient envisagées : une page sur
 l'écart de R139, à faire lire par un physicien du réseau ; et le chemin C de la feuille de route, la gravité analogue
@@ -4283,3 +4285,85 @@ d'origine, le vide comme réseau de lignes adaptées, que l'erratum V2.11 a clos
 transmission line », avec une phrase d'accroche qui dit ce qui reste vrai : un filament à charges opposées est une
 corde ouverte, et une corde porte des ondes comme une ligne de transmission (R127). Depuis le même jour la page
 s'ouvre sur un sommaire de ce qui tient, six points sans prédiction nouvelle.
+
+**R151 — L'écart de 31 MeV devant la règle publiée de la demi-largeur (calcul du 19 décembre 2026, inscrit le 22).**
+Question examinée : l'écart entre la tension tirée des masses mesurées, 423,7 ± 2,5 MeV (R137), et celle tirée du
+potentiel statique du réseau, 445(3)(6) MeV publiés et 455 ± 8 MeV avec la forme d'une corde (R139), est-il déjà connu
+et expliqué ? R139 le disait établi sous condition : son verdict dépendait du budget d'erreur des spectres. Script
+`matter/rebuild/ds_half_width_rule.py`, 8/8. Critère : `matter/rebuild/R151_CRITERE.md`. Publications lues :
+`matter/rebuild/R151_PUBLICATIONS.md`.
+*A. Le critère, écrit avant.* Deux contrôles. Le premier : si une source publiée traite cet écart et l'explique avec des
+nombres, le chemin B se ferme avec la mention « déjà publié », quel que soit le calcul. Le second : un seul calcul
+nouveau, la règle publiée de la demi-largeur, appliquée telle que publiée, sans autre pondération essayée. Seuils, en
+écarts types, erreurs ajoutées en quadrature, contre 445 ± 6,7 MeV et contre 455 ± 8 MeV : sous 2 des deux côtés,
+l'écart est expliqué par l'incertitude propre des masses des résonances ; au-dessus de 3 des deux côtés, il tient ; tout
+autre cas est dit non tranché. Le critère est écrit le 19 décembre à 19:28 UTC ; la convention (états retenus, états
+très étroits, incertitude, trois sensibilités annoncées) est recopiée de la source à 19:32 ; les choix d'exécution sont
+écrits dans l'en-tête du script à 19:54, avant son premier lancement. Empreinte SHA-256 du fichier du critère :
+`274dfd393ac7af761cdf3664c11225810a7570b6119602ae99a6669ce8a61648`.
+*B. Les publications.* Vingt articles lus sur arXiv en texte complet et cinq en résumé, parcourus par recherche de
+passages. L'imprécision d'une tension tirée d'une pente est écrite depuis 1998 : Negele (hep-lat/9804017) parle d'un
+« rough argument » et ne tient pas pour un problème sérieux un désaccord de 5 à 10 % entre des paramètres du réseau
+fixés ainsi et ceux tirés d'autres grandeurs ; l'écart du dossier vaut 4,8 à 6,9 %. Bali (hep-ph/0001312, table 2.2)
+tabule de 424 à 480 MeV selon la lignée. Du côté du réseau, la tension dépend de la forme ajustée, 467 ou 482 MeV
+(arXiv:2206.03156, cité par arXiv:2403.00754), ce que les auteurs appellent une « inherent uncertainty ». L'écart se
+voit dans trois publications sans y être traité : un spectre calculé sur réseau s'accorde mieux aux masses mesurées avec
+395 MeV qu'avec 444 (arXiv:1304.4437, sans quarks dynamiques) ; la pente radiale calculée vaut 3,65 à 3,95 fois √σ pour
+2,65 mesurée, ce que les auteurs jugent « in the same ballpark » (arXiv:2508.05446, arXiv:2603.01583) ; la pente 0,88
+GeV⁻² donne 295 MeV de température de Hagedorn pour 323(3) par le réseau, la suite étant renvoyée à plus tard
+(arXiv:2603.28668). Aucune source lue ne confronte la tension des trajectoires en spin à celle du potentiel statique
+moderne pour en expliquer la différence avec des nombres. **Lecture : connu, non expliqué.** Le premier contrôle n'est
+pas rempli ; le calcul décide.
+*C. La règle et son application.* Masjuan, Ruiz Arriola et Broniowski (Phys. Rev. D 85, 094006 (2012), arXiv:1203.4782)
+prennent pour incertitude de la masse d'une résonance la moitié de sa largeur ; leur équation (4) s'écrit χ² = Σ ((M² −
+M²_exp) / (ΓM))². Ils l'appliquent aux mésons légers sans étrangeté : dans l'ajustement de R137 ce sont 21 états de
+quatre familles (π/b, ρ/a, η/h, ω/f) ; les 17 états des familles K*, φ, D, Ds* et Ψ sortent du calcul. Le modèle de R136
+et R137 est inchangé, corde tournante à extrémités de 60 MeV, une pente commune, une ordonnée par famille : seule la
+mesure d'écart change. Incertitude : Δχ² = 1 sur la pente, ordonnées réajustées, sans remise à l'échelle, comme dans la
+source. Masses et largeurs du PDG 2026 lues à la source le 19 décembre, aucune de mémoire ; sept états n'y ont qu'une
+mesure, sans moyenne. Deux états très étroits, η(548) et ω(782), ancrent leur famille sans peser sur les autres, chaque
+famille ayant sa propre ordonnée.
+*D. Contrôles du calcul.* R137 refait par import : 38 états, 423,7 ± 2,5 MeV. Avec des extrémités sans masse le problème
+est une régression linéaire pondérée, de solution exacte, β = 1,1724 ± 0,0414 GeV² : le minimiseur la redonne, à 10⁻⁶
+près pour la pente et à 10⁻⁴ près pour l'erreur. Famille par famille, la droite simple donne 1,124 ± 0,096 GeV² pour
+ρ/a, 1,240 ± 0,069 pour η/h et 1,100 ± 0,071 pour ω/f, contre 1,19(10), 1,22(10) et 1,09(11) dans la table I de la
+source, faite avec les masses de 2011 : chacune à moins d'une erreur publiée.
+*E. Le résultat.* α′ = 0,8633 (+0,0317 −0,0296) GeV⁻², soit **√σ = 429,4 (+7,5 −7,7) MeV**, avec χ² = 4,28 pour 16
+degrés de liberté ; le plus grand écart d'un état est de 0,95 barre, pour h3(2025). Écart au réseau : 15,6 MeV, **1,55
+écart type**, contre 445 ± 6,7 MeV ; 25,6 MeV, **2,33 écarts types**, contre 455 ± 8 MeV. Avec la demi-largeur de
+l'intervalle : 1,54 et 2,32 ; avec son autre côté : 1,53 et 2,31 ; par le profil complet du χ² : 1,55 et 2,34. Avec
+l'ancienne valeur et l'ancienne erreur, le même script donne contre les mêmes valeurs du réseau 2,97 et 3,73 ; R139
+écrivait 3,65, avec les valeurs non arrondies 454,8 ± 8,1. Pour information, contre les 467 ± 4 MeV tirés de la
+température de Hagedorn (R143) : 4,41.
+*F. Sensibilités annoncées d'avance, sans valeur de verdict.* (a) Les mêmes 21 états avec l'ancienne mesure d'écart :
+424,0 ± 3,7 MeV, soit 2,75 et 3,52 écarts types ; le choix des états ne déplace la valeur que de 0,3 MeV. (b) La
+variante en masse de la source : 429,9 ± 7,6 MeV, soit 1,49 et 2,28. (c) La pente publiée par la source pour ses
+trajectoires en spin, 1,16(4) GeV², convertie en tension : 429,7 ± 7,4 MeV, soit 1,53 et 2,32. **La règle remonte la
+valeur de 5 à 6 MeV et triple son incertitude, de ± 2,5 à ± 7,6 MeV.** Les deux effets comptent à parts voisines : avec
+la nouvelle valeur et l'ancienne erreur l'écart vaudrait 2,18 et 3,06 ; l'incertitude l'amène à 1,55 et 2,33.
+**Verdict : NON TRANCHÉ selon les seuils écrits d'avance, quel que soit le côté d'erreur retenu ; CONNU MAIS NON
+EXPLIQUÉ pour les publications lues.** Avec la règle publiée de la demi-largeur la tension des spectres vaut 429,4 (+7,5
+−7,7) MeV et l'écart au réseau 1,55 et 2,33 écarts types : ni sous 2 des deux côtés, ni au-dessus de 3 des deux côtés.
+Ce que cela change : le verdict de R139, « écart établi », était conditionnel au budget d'erreur des spectres, et la
+condition ne tient pas devant une règle publiée. **Le dossier ne présente plus cet écart comme établi. Il reste une
+différence de 5 à 7 % entre deux lectures de la tension, connue des publications, que personne n'y explique avec des
+nombres, et dont la signification dépend de l'incertitude qu'on donne à la masse d'une résonance.** Les nombres de R137
+et de R139 ne changent pas ; leur lecture change. Le témoin de R143 reste à 4,4 écarts types, avec ses réserves ; sa
+source tire aussi du comptage des états mesurés une température de 340,1 ± 0,3 MeV, soit 492 MeV de tension, au-dessus
+du réseau (arXiv:2601.22902) : il ne penche pas d'un seul côté. La valeur de la base, 430,3 MeV, retirée comme
+prédiction (R134), est à 0,1 écart type de cette tension des spectres, à 2,2 sous 445 ± 6,7 et à 3,1 sous 455 ± 8 : on
+retrouve la lecture de R133, ni confirmée ni exclue, et elle reste retirée. Avec cette règle, aucun des deux résultats
+que la feuille de route comptait pour une note courte, un écart établi à plus de trois écarts types avec son budget
+d'erreur ou une réconciliation chiffrée, n'est atteint ; la note et la suite du chemin B restent des décisions de
+l'auteur. Aucun nombre de la CD n'entre dans l'ajustement ni dans le verdict ; pas de découverte. Limites : le critère
+n'a pas été déposé au dossier avant le calcul, et son antériorité repose sur les heures et l'empreinte notées pendant le
+travail, que le lecteur ne peut pas vérifier ; les publications ont été parcourues par recherche de passages, dans leur
+version d'arXiv, et non lues d'un bout à l'autre : une explication formulée avec d'autres mots a pu échapper ; sept des
+21 largeurs viennent d'une seule mesure, et seule la valeur centrale des largeurs entre dans le calcul ; la règle est
+contestée (Peláez, arXiv:2509.08648, section 4.10 : la largeur ne doit pas être prise pour l'incertitude de la masse) et
+ses barres dépassent la dispersion observée (χ² de 0,27 par degré de liberté) : elle est prudente, et un écart qu'elle
+ne confirme pas n'est pas pour autant expliqué ; le côté du réseau n'est pas réexaminé, 455 ± 8 MeV restant la lecture
+de R139, faite sur un modèle publié et une seule maille ; après le premier lancement, dont la sortie est gardée
+(`matter/rebuild/R151_premier_lancement.txt`), l'affichage a été retouché et des bornes de non-régression ajoutées, puis
+à l'inscription le script a été renommé et a reçu un bloc d'information sans contrôle, sans que changent les données, le
+modèle, la mesure d'écart ni les seuils ; aucun spécialiste n'a relu ce calcul.

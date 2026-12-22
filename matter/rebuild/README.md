@@ -11,6 +11,11 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision du 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_half_width_rule.py` — R151 : l'écart de 31 MeV devant la règle publiée de la demi-largeur, avec un critère écrit
+  avant le calcul (`R151_CRITERE.md`), la lecture des publications (`R151_PUBLICATIONS.md`) et la sortie du premier
+  lancement (`R151_premier_lancement.txt`). L'écart est connu des publications et n'y est pas expliqué. Sur les 21 états
+  légers sans étrangeté la tension des spectres vaut 429,4 (+7,5 −7,7) MeV : 1,55 écart type sous 445 ± 6,7 MeV et 2,33
+  sous 455 ± 8. Non tranché selon les seuils écrits d'avance ; l'écart n'est plus présenté comme établi. 8/8.
 - `ds_glueball_closed_loop.py` — R150 : question examinée le 19 décembre, la boule de glu de BESIII, corde refermée,
   est-elle une corde dipolaire ? C'est la corde des hadrons refermée : une chaîne de dipôles sans bout libre, donc
   sans pôle ni moment d'ensemble. La boucle fermée de R120 est la corde fermée de Nambu-Goto ; son accord à 4 % avec
@@ -55,6 +60,7 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   la forme d'une corde il donne 454,8 MeV dans la fenêtre de 0,4 à 1,0 fm, et non 445 ; avec la dépendance à la
   fenêtre, 455 ± 8 MeV contre 423,7 ± 2,5 pour les spectres : 31 MeV, 3,65 écarts types, 2,97 avec le budget le plus
   prudent ; le niveau le plus bas du fil décroche entre 1,1 et 1,3 fm.
+  Depuis R151 cet écart n'est plus présenté comme établi.
 - `ds_string_relaxation.py` — R138 : la détente du fil (aplatissement publié du potentiel) appliquée à la corde
   tournante ; elle remonte la tension demandée par les spectres de 424 à 430 MeV et dégrade l'ajustement d'autant ;
   écart complet au réseau 2,9 à 3,0 écarts types contre 3,0 sans détente, seuil écrit d'avance 2 : piste exclue.

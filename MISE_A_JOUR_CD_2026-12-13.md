@@ -37,6 +37,12 @@ résultats négatifs que chacun peut refaire. Et un écart à faire vérifier, 3
 d'après les masses mesurées des particules, 455 d'après un calcul sur ordinateur. La CD n'y est pour rien : aucun de
 ses nombres n'entre dans ce calcul.
 
+**Note du 22 décembre 2026.** Cet écart a été contrôlé depuis (R151, `matter/rebuild/ds_half_width_rule.py`). Les
+publications le connaissent et ne l'expliquent pas. Avec une règle publiée, qui compte la moitié de la largeur d'une
+particule instable comme incertitude de sa masse, les masses mesurées donnent 429 ± 8 MeV au lieu de 424 ± 2,5, et
+l'écart au calcul sur ordinateur tombe à 1,5 et 2,3 écarts types selon la valeur retenue pour ce calcul : ni établi, ni
+expliqué. Le reste de cette page est laissé dans son état du 13 décembre.
+
 **Ce que les autres ont publié depuis le 21 novembre.** Rien qui change un verdict du dossier. Un article révisé le
 10 décembre apporte un troisième témoin à cet écart : un autre calcul sur ordinateur, celui de la matière de quarks
 chauffée, donne une tension de 467. Deux calculs différents tombent donc du même côté, loin des 424 tirés des masses
@@ -129,6 +135,8 @@ Ce qui suit est la somme des décisions du 22 novembre et des choix faits par d�
   du réseau, ajusté avec la forme d'une corde, donne 455 ± 8 MeV : 31 MeV d'écart, soit 3,65 écarts types, et 2,97 avec
   le budget d'erreur le plus prudent (R139). La seule piste publiée pour cet écart, la détente du fil par création de
   paires, ne le réduit pas (R138). Le niveau le plus bas du fil décroche entre 1,1 et 1,3 fm (R139).
+  Note du 22 décembre : avec la règle publiée de la demi-largeur l'écart vaut 1,55 et 2,33 écarts types et n'est
+  plus présenté comme établi (R151).
 - **Sur une ligne électrique.** La loi de Hawking est retrouvée en simulation ; un banc montrerait les deux ondes
   produites, mais ne lirait leur proportion qu'à 15 % près avec des pièces triées à 1 % (R140, R141). Ce n'est pas une
   découverte. Ce chemin est mis de côté depuis le 27 novembre.
@@ -154,7 +162,7 @@ Limite : la revue porte sur arXiv seulement, par expressions exactes dans les r�
 
 | Question | De qui elle relève | État |
 |---|---|---|
-| Pourquoi les deux tensions du fil diffèrent de 31 MeV | De la physique des hadrons, pas de la CD | Écart chiffré (R139), avec un troisième témoin du côté du réseau (R143). La note courte prévue par la feuille de route est une décision de l'auteur |
+| Pourquoi les deux tensions du fil diffèrent de 31 MeV | De la physique des hadrons, pas de la CD | Écart chiffré (R139), avec un troisième témoin du côté du réseau (R143). La note courte prévue par la feuille de route est une décision de l'auteur. Note du 22 décembre : connu et non expliqué dans les publications lues ; non tranché avec la règle publiée de la demi-largeur, et plus présenté comme établi (R151) |
 | Ce qui porte le moment magnétique du nucléon dans l'image des brins | Du secteur matière de la CD | Ouvert, sans piste (R115) |
 | La part forte de l'écart neutron-proton | Du réseau | La prochaine valeur au point physique tranche (R117, R118) |
 | Refaire à la main ce qui est revendiqué | De l'auteur, règle 1 de la feuille de route | Liste dans `TDC.md`, §14 |

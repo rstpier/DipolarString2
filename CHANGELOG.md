@@ -159,6 +159,16 @@
   site suivent. L'édition V2.11, scellée, cite encore l'adresse précédente ; le README et le site
   le signalent
 - 19 décembre : le domaine `dipolarstrings.org` est rattaché à ce dépôt
+- 22 décembre, contrôle de l'écart de 31 MeV entre les deux tensions du fil (R151, calcul du 19
+  décembre, critère écrit avant) : les publications le connaissent et ne l'expliquent pas
+  (imprécision de 5 à 10 % admise depuis 1998 ; écart visible dans trois publications ; aucune
+  explication chiffrée dans les vingt-cinq sources lues) ; avec la règle publiée de la demi-largeur,
+  sur les 21 états légers sans étrangeté, la tension des spectres vaut 429,4 (+7,5 −7,7) MeV, à 1,55
+  et 2,33 écarts types des deux valeurs du réseau ; non tranché selon les seuils écrits d'avance ;
+  l'écart n'est plus présenté comme établi
+- 22 décembre : le sommaire du site, le README, la feuille de route et la page du 13 décembre
+  reçoivent ce résultat ; les 132 scripts du dossier qui tournent dans la session de travail ont été
+  relancés, sans échec, les 14 autres demandant une bibliothèque de calcul absente
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 
