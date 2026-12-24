@@ -1,0 +1,171 @@
+Equipe S1 -- etape 1 du complement, VERSION 2 (section 5 ; section 14 ; precisions). Aucun tir avec sonde sur la ligne non lineaire a echelon.
+numpy 2.5.3 ; python 3.13.18
+empreintes SHA-256 : sim.py 401771cf0888da62 ; mesures.py ca2713e3e96a7e36 ; lecture.py 283097bd421e653f ; regle.py fcfa066af40ef7d2 ; etape1.py 73b7a68d1cdc24e9 ; ADDENDUM.md cbd9398860369121 ; PRECISIONS_v2.md f4bc74bf3160ca41 ; CRITERE.md 2bff643026fd090f
+
+== Epreuves du code ==
+Epreuve pertes.json : plus grand ecart 3.94e-10 (sortie I 4.97e-11, memoires 4.47e-11) ; seuil 1e-9 ; tenu ; A(m=1, 4/9, Qb=200) = 0.007969 (complement : 0,007969)
+Epreuve valeurs propres d'un pas contre la relation 3.5 (24 matrices, 1728 valeurs propres, anneau de 16 cellules) : plus grande distance d'une valeur propre a une racine de la relation 3.11e-15 ; plus grand ecart du mode oscillant a une valeur propre 3.07e-15 ; seuil 1e-9 ; tenu
+Epreuve tableaux : tableau 3.6 redonne a 5.0e-07 pres (6 decimales) ; temoin sans pertes w_lim = 0.25730 (complement 0,25730), sondes 0.3729 ; 0.5901 ; 0.7759 (0,3729 ; 0,5901 ; 0,7759) ; grille B m = 1, 4/9 : w_lim 0.20548 (0,20548), sondes 0.2518 ; 0.4104 ; 0.5573 (0,2518 ; 0,4104 ; 0,5573), T_f 87 ; 67 ; 46 (87 ; 67 ; 46) ; kappa 0.475200 ; Omega_s 2.714646 (2,714646)
+Epreuve onde libre (tir() sur ligne lineaire uniforme, k complexe mesure entre les cellules 100 et 200) : aucune : dRe k = 2.7e-07, dIm k = -1.3e-07 (Im k = 0.000e+00) ; racine : dRe k = 4.8e-08, dIm k = -2.1e-08 (Im k = -6.635e-03) ; constante : dRe k = 6.7e-08, dIm k = -3.2e-08 (Im k = -1.422e-02) ; plus grand ecart 2.7e-07 (informatif : regime etabli a 1e-5 pres)
+
+== Controles ==
+Controle 1 (raccord a R141 ; front impose, 195 cellules, lecture a la cellule 150, pas 1/6, six colonnes, sans pertes)
+   x = 1.5 : omega_p = 0.529879 ; R = 0.2116 ; R141 lit 0.2116 ; ecart -0.01 % (fenetre de 7.2 : R = 0.2116, -0.01 %) ; part 0.9979 ; enregistrement contre le code R141 relance : ecart max 1.45e-10 sur 317 echantillons (amplitude 4.63e-03) ; R du code R141 : 0.2116
+   x = 2.0 : omega_p = 0.676799 ; R = 0.1318 ; R141 lit 0.1318 ; ecart +0.01 % (fenetre de 7.2 : R = 0.1318, +0.01 %) ; part 0.9977 ; enregistrement contre le code R141 relance : ecart max 5.92e-11 sur 258 echantillons (amplitude 3.45e-03) ; R du code R141 : 0.1318
+   x = 2.5 : omega_p = 0.807196 ; R = 0.0694 ; R141 lit 0.0694 ; ecart -0.06 % (fenetre de 7.2 : R = 0.0694, -0.07 %) ; part 0.9968 ; enregistrement contre le code R141 relance : ecart max 7.18e-11 sur 197 echantillons (amplitude 2.91e-03) ; R du code R141 : 0.0694
+   plus grand ecart 0.06 % ; seuil 5 % ; TENU
+   Epreuve des enregistrements du controle 1 : ecart relatif max 3.14e-08 au code de reference (seuil 1e-6) ; tenu
+Controle 2 (conservation ; impulsion seule, echelon 4/9, t0 = 30, lecture a t0 + 300 = 330 et a la fin, 430)
+   m=1 sans pertes : charge au pas 1/12 : t = 330 : ecart 9.66e-13 pour un seuil 3.01e-04 (relatif 3.2e-15) ; t = 430 : ecart 1.14e-12 pour un seuil 4.01e-04 (relatif 2.8e-15) ; tenue
+      defaut relatif d'energie a t = 330, pas 1/6 ... 1/96 : -2.794e-03 ; -6.766e-04 ; -1.687e-04 ; -4.206e-05 ; -1.051e-05 ; ordre mesure sur les trois pas les plus fins 2.004 (log2 des rapports successifs : 2.05 ; 2.00 ; 2.00 ; 2.00) ; extrapole a pas nul -3.39e-08 ; seuil 1e-6 ; tenue ; au pas de la grille -6.77e-04
+   m=0.5 sans pertes : charge au pas 1/12 : t = 330 : ecart 2.27e-13 pour un seuil 9.54e-04 (relatif 2.4e-16) ; t = 430 : ecart 1.14e-13 pour un seuil 1.27e-03 (relatif 8.9e-17) ; tenue
+      defaut relatif d'energie a t = 330, pas 1/6 ... 1/96 : -2.209e-03 ; -5.351e-04 ; -1.330e-04 ; -3.321e-05 ; -8.300e-06 ; ordre mesure sur les trois pas les plus fins 2.003 (log2 des rapports successifs : 2.05 ; 2.01 ; 2.00 ; 2.00) ; extrapole a pas nul -1.72e-08 ; seuil 1e-6 ; tenue ; au pas de la grille -5.35e-04
+   m=1 racine Qb=100 : charge au pas 1/12 : t = 330 : ecart 7.96e-13 pour un seuil 2.81e-04 (relatif 2.8e-15) ; t = 430 : ecart 1.14e-13 pour un seuil 3.70e-04 (relatif 3.1e-16) ; tenue
+      defaut relatif d'energie a t = 330, pas 1/6 ... 1/96 : -1.029e-03 ; -2.517e-04 ; -6.261e-05 ; -1.563e-05 ; -3.906e-06 ; ordre mesure sur les trois pas les plus fins 2.002 (log2 des rapports successifs : 2.03 ; 2.01 ; 2.00 ; 2.00) ; extrapole a pas nul -6.80e-09 ; seuil 1e-6 ; tenue ; au pas de la grille -2.52e-04
+   controle 2 : TENU
+Controle 5a (soliton de Toda seul, q = 1.163843, n0 = 60, cellules 100 a 300 ; vitesse exacte 1.241547, crete exacte 2.087927)
+   pas 1/96 : vitesse 1.2415586, ecart relatif +9.16e-06 ; cretes de 2.088049 a 2.088049, etendue relative 3.12e-08 (plus grand ecart a la moyenne 2.34e-08 ; a la crete exacte 5.88e-05)
+   pas 1/12 : vitesse 1.2422807, ecart relatif +5.91e-04 ; cretes de 2.095674 a 2.095838, etendue relative 7.85e-05 (plus grand ecart a la moyenne 4.85e-05 ; a la crete exacte 3.79e-03)
+   exige au pas 1/96 : vitesse a 1e-4, cretes egales a 1e-4 ; TENU
+Controle 5b, version 2 (sonde 0,40 a travers le soliton, n0 = 30, t0 = 468.1667, cellule 267, demi-difference de s = +-1 ; fenetres [t_c - 60 ; t_c - 10] et [t_c + 10 ; t_c + 40] ; deux phases exigees)
+   pas 1/24, phase sin : crete a t = 659.028 ; amplitude avant 1.00108 eps, apres / avant - 1 = +0.803 % ; residu efficace de la seconde fenetre 0.023 % de la sonde efficace (premiere : 0.058 %) ; dephasage -0.7665 rad | a cote, fenetre de la version 1 [t_c + 10 ; t_c + 60] : -2.98 %, residu 20.6 %
+   pas 1/24, phase cos : crete a t = 659.029 ; amplitude avant 1.00106 eps, apres / avant - 1 = +0.884 % ; residu efficace de la seconde fenetre 0.211 % de la sonde efficace (premiere : 0.054 %) ; dephasage -0.7661 rad | a cote, fenetre de la version 1 [t_c + 10 ; t_c + 60] : -4.93 %, residu 27.3 %
+   pas 1/12, phase sin : crete a t = 658.941 ; amplitude avant 1.00119 eps, apres / avant - 1 = +0.795 % ; residu efficace de la seconde fenetre 0.033 % de la sonde efficace (premiere : 0.058 %) ; dephasage -0.7646 rad | a cote, fenetre de la version 1 [t_c + 10 ; t_c + 60] : -2.89 %, residu 21.0 %
+   pas 1/12, phase cos : crete a t = 658.943 ; amplitude avant 1.00117 eps, apres / avant - 1 = +0.875 % ; residu efficace de la seconde fenetre 0.198 % de la sonde efficace (premiere : 0.054 %) ; dephasage -0.7644 rad | a cote, fenetre de la version 1 [t_c + 10 ; t_c + 60] : -5.08 %, residu 27.4 %
+   exige au pas 1/24, aux deux phases : amplitudes egales a 1 %, residu de la seconde fenetre sous 1 % ; plus grand des quatre nombres : 0.884 % ; TENU
+   a cote : la sonde entree derriere le point d'ajout du soliton arrive a la cellule 267 a t_c + 51.0 ; dephasage attendu par la theorie du reseau de Toda d'apres le complement : 0,762 rad en valeur absolue
+
+== Temoin positif (front impose U = 1,2, c_b = 1,5, W = 0,5 ; 400 cellules, lecture a la cellule 267, pas 1/12, deux phases) ==
+Temoin positif, niveau « sans pertes » : U = 1.200000, c_b = 1.5, W = 0.5, kappa = 0.475200, w_lim = 0.25730
+   omega_p = 0.3729 (w = 0.07719) ; t0 = 467.1667 ; T_f = 117.48 ; battements 3.33 / 1.40 / 1.93 ; lisible ; part a blanc 0.274
+      stricte : R = 0.34756 (sin 0.34551, cos 0.34962) ; part a 0.99836 (sin 0.99836, cos 0.99912) ; R ramene au passage 0.34756 ; non corrige des pertes 0.34756 | toleree : R = 0.34870 ; part a 0.99850 | lambda2 = 0.0e+00
+   omega_p = 0.5901 (w = 0.12865) ; t0 = 478.5000 ; T_f = 89.31 ; battements 4.43 / 1.63 / 2.80 ; lisible ; part a blanc 0.231
+      stricte : R = 0.17228 (sin 0.17032, cos 0.17424) ; part a 0.99658 (sin 0.99658, cos 0.99896) ; R ramene au passage 0.17228 ; non corrige des pertes 0.17228 | toleree : R = 0.17255 ; part a 0.99679 | lambda2 = 0.0e+00
+   omega_p = 0.7759 (w = 0.18011) ; t0 = 493.8333 ; T_f = 60.87 ; battements 4.61 / 1.43 / 3.18 ; lisible ; part a blanc 0.226
+      stricte : R = 0.08101 (sin 0.08109, cos 0.08093) ; part a 0.99563 (sin 0.99563, cos 0.99767) ; R ramene au passage 0.08101 ; non corrige des pertes 0.08101 | toleree : R = 0.08103 ; part a 0.99580 | lambda2 = 0.0e+00
+   lecture stricte : a tenue (part min 0.9956) ; b tenue (plus grand ecart 1.77 %, prefacteur 1.045) ; c tenue (T/(kappa/2pi) = 0.9344) ; droite par l'origine : T0/(kappa/2pi) = 0.9554, ecart 2.2 %
+   lecture toleree : a tenue (part min 0.9958) ; b tenue (plus grand ecart 1.76 %, prefacteur 1.051) ; c tenue (T/(kappa/2pi) = 0.9325) ; droite par l'origine : T0/(kappa/2pi) = 0.9560, ecart 2.2 % ; c_b'/c_b0 = 0.999939
+   controle 3 : lambda2 = 0.0e+00 ; 0.0e+00 ; 0.0e+00 ; seuil 0,01 ; tenu
+   controle 4 : R au pas 1/24 contre 1/12 : 0.34716 contre 0.34756 (-0.12 % ; phases -0.14 et -0.10 %) ; 0.17169 contre 0.17228 (-0.34 % ; phases -0.31 et -0.37 %) ; 0.08042 contre 0.08101 (-0.73 % ; phases -1.11 et -0.36 %) ; seuil 2 % ; tenu
+      au pas 1/24, lecture stricte : part min 0.9955 ; ecart b 1.81 % ; T/(kappa/2pi) = 0.9315
+   relectures decalees (non exigees ; fenetres nominales) :
+      U -0.3 % : stricte : part 0.804, b 0.3 %, T/TH 0.922 (tenue / tenue / tenue) | toleree : part 0.980, b 1.5 %, T/TH 0.889 (tenue / tenue / tenue), c_b'/c_b nominal 0.99837
+      U -0.1 % : stricte : part 0.970, b 1.6 %, T/TH 0.941 (tenue / tenue / tenue) | toleree : part 0.993, b 1.7 %, T/TH 0.923 (tenue / tenue / tenue), c_b'/c_b nominal 0.99941
+      U +0.1 % : stricte : part 0.978, b 1.7 %, T/TH 0.920 (tenue / tenue / tenue) | toleree : part 0.996, b 1.9 %, T/TH 0.935 (tenue / tenue / tenue), c_b'/c_b nominal 1.00047
+      U +0.3 % : stricte : part 0.816, b 1.4 %, T/TH 0.869 (tenue / tenue / tenue) | toleree : part 0.988, b 2.3 %, T/TH 0.920 (tenue / tenue / tenue), c_b'/c_b nominal 1.00154
+      cb -0.3 % : stricte : part 0.480, b 2.8 %, T/TH 0.813 (manque nettement / tenue / non tenue) | toleree : part 0.996, b 1.8 %, T/TH 0.932 (tenue / tenue / tenue), c_b'/c_b nominal 0.99994
+      cb -0.1 % : stricte : part 0.917, b 1.2 %, T/TH 0.900 (tenue / tenue / tenue) | toleree : part 0.996, b 1.8 %, T/TH 0.932 (tenue / tenue / tenue), c_b'/c_b nominal 0.99994
+      cb +0.1 % : stricte : part 0.902, b 1.6 %, T/TH 0.963 (tenue / tenue / tenue) | toleree : part 0.996, b 1.8 %, T/TH 0.932 (tenue / tenue / tenue), c_b'/c_b nominal 0.99994
+      cb +0.3 % : stricte : part 0.477, b 2.3 %, T/TH 0.977 (manque nettement / tenue / tenue) | toleree : part 0.996, b 1.8 %, T/TH 0.932 (tenue / tenue / tenue), c_b'/c_b nominal 0.99994
+   stabilite : 36 tirs, tous stables : True (plus grand c_max dt = 0.1250)
+Temoin positif, niveau « racine Qb=200 » : U = 1.200000, c_b = 1.5, W = 0.5, kappa = 0.475200, w_lim = 0.25381, A = 0.008154
+   omega_p = 0.3567 (w = 0.07614) ; t0 = 467.5000 ; T_f = 116.02 ; battements 3.29 / 1.39 / 1.90 ; lisible ; part a blanc 0.276
+      stricte : R = 0.36059 (sin 0.36844, cos 0.35275) ; part a 0.99477 (sin 0.99477, cos 0.99974) ; R ramene au passage 0.36405 ; non corrige des pertes 0.35950 | toleree : R = 0.36070 ; part a 0.99478 | lambda2 = 0.0e+00
+   omega_p = 0.5712 (w = 0.12691) ; t0 = 478.0000 ; T_f = 88.16 ; battements 4.38 / 1.61 / 2.76 ; lisible ; part a blanc 0.233
+      stricte : R = 0.17462 (sin 0.17189, cos 0.17736) ; part a 0.99629 (sin 0.99629, cos 0.99963) ; R ramene au passage 0.17682 ; non corrige des pertes 0.13366 | toleree : R = 0.17468 ; part a 0.99628 | lambda2 = 0.0e+00
+   omega_p = 0.7562 (w = 0.17767) ; t0 = 492.6667 ; T_f = 60.11 ; battements 4.55 / 1.42 / 3.13 ; lisible ; part a blanc 0.229
+      stricte : R = 0.08390 (sin 0.08385, cos 0.08395) ; part a 0.99752 (sin 0.99752, cos 0.99883) ; R ramene au passage 0.08510 ; non corrige des pertes 0.06876 | toleree : R = 0.08390 ; part a 0.99753 | lambda2 = 0.0e+00
+   lecture stricte : a tenue (part min 0.9948) ; b tenue (plus grand ecart 0.26 %, prefacteur 1.078) ; c tenue (T/(kappa/2pi) = 0.9206) ; droite par l'origine : T0/(kappa/2pi) = 0.9561, ecart 3.4 %
+   lecture toleree : a tenue (part min 0.9948) ; b tenue (plus grand ecart 0.28 %, prefacteur 1.078) ; c tenue (T/(kappa/2pi) = 0.9204) ; droite par l'origine : T0/(kappa/2pi) = 0.9562, ecart 3.4 % ; c_b'/c_b0 = 0.999994
+   controle 3 : lambda2 = 0.0e+00 ; 0.0e+00 ; 0.0e+00 ; seuil 0,01 ; tenu
+   controle 4 : R au pas 1/24 contre 1/12 : 0.36039 contre 0.36059 (-0.06 % ; phases -0.03 et -0.09 %) ; 0.17418 contre 0.17462 (-0.26 % ; phases -0.25 et -0.26 %) ; 0.08320 contre 0.08390 (-0.84 % ; phases -1.01 et -0.67 %) ; seuil 2 % ; tenu
+      au pas 1/24, lecture stricte : part min 0.9948 ; ecart b 0.38 % ; T/(kappa/2pi) = 0.9167
+   relectures decalees (non exigees ; fenetres nominales) :
+      U -0.3 % : stricte : part 0.829, b 4.1 %, T/TH 0.916 (tenue / tenue / tenue) | toleree : part 0.981, b 0.0 %, T/TH 0.886 (tenue / tenue / tenue), c_b'/c_b nominal 0.99845
+      U -0.1 % : stricte : part 0.972, b 1.2 %, T/TH 0.932 (tenue / tenue / tenue) | toleree : part 0.993, b 0.2 %, T/TH 0.914 (tenue / tenue / tenue), c_b'/c_b nominal 0.99947
+      U +0.1 % : stricte : part 0.974, b 1.8 %, T/TH 0.900 (tenue / tenue / tenue) | toleree : part 0.994, b 0.4 %, T/TH 0.922 (tenue / tenue / tenue), c_b'/c_b nominal 1.00052
+      U +0.3 % : stricte : part 0.831, b 5.9 %, T/TH 0.832 (tenue / tenue / non tenue) | toleree : part 0.990, b 0.9 %, T/TH 0.907 (tenue / tenue / tenue), c_b'/c_b nominal 1.00157
+      cb -0.3 % : stricte : part 0.565, b 9.9 %, T/TH 0.779 (non tenue / tenue / non tenue) | toleree : part 0.995, b 0.3 %, T/TH 0.920 (tenue / tenue / tenue), c_b'/c_b nominal 0.99999
+      cb -0.1 % : stricte : part 0.921, b 2.9 %, T/TH 0.876 (tenue / tenue / tenue) | toleree : part 0.995, b 0.3 %, T/TH 0.920 (tenue / tenue / tenue), c_b'/c_b nominal 0.99999
+      cb +0.1 % : stricte : part 0.917, b 2.5 %, T/TH 0.951 (tenue / tenue / tenue) | toleree : part 0.995, b 0.3 %, T/TH 0.920 (tenue / tenue / tenue), c_b'/c_b nominal 0.99999
+      cb +0.3 % : stricte : part 0.561, b 10.3 %, T/TH 0.908 (non tenue / tenue / tenue) | toleree : part 0.995, b 0.3 %, T/TH 0.920 (tenue / tenue / tenue), c_b'/c_b nominal 0.99999
+   stabilite : 36 tirs, tous stables : True (plus grand c_max dt = 0.1250)
+Temoin positif, niveau « racine Qb=100 » : U = 1.200000, c_b = 1.5, W = 0.5, kappa = 0.475200, w_lim = 0.25029, A = 0.016308
+   omega_p = 0.3408 (w = 0.07509) ; t0 = 468.0000 ; T_f = 114.58 ; battements 3.26 / 1.38 / 1.88 ; lisible ; part a blanc 0.278
+      stricte : R = 0.36708 (sin 0.37896, cos 0.35521) ; part a 0.98652 (sin 0.98652, cos 0.99976) ; R ramene au passage 0.37439 ; non corrige des pertes 0.41530 | toleree : R = 0.36731 ; part a 0.98634 | lambda2 = 0.0e+00
+   omega_p = 0.5523 (w = 0.12515) ; t0 = 477.5000 ; T_f = 87.01 ; battements 4.32 / 1.60 / 2.73 ; lisible ; part a blanc 0.234
+      stricte : R = 0.16827 (sin 0.15658, cos 0.17997) ; part a 0.96924 (sin 0.96924, cos 0.99988) ; R ramene au passage 0.17270 ; non corrige des pertes 0.10039 | toleree : R = 0.16737 ; part a 0.96984 | lambda2 = 0.0e+00
+   omega_p = 0.7363 (w = 0.17521) ; t0 = 491.5000 ; T_f = 59.36 ; battements 4.49 / 1.40 / 3.09 ; lisible ; part a blanc 0.231
+      stricte : R = 0.08824 (sin 0.09113, cos 0.08536) ; part a 0.98656 (sin 0.98656, cos 0.99906) ; R ramene au passage 0.09093 ; non corrige des pertes 0.06562 | toleree : R = 0.08850 ; part a 0.98648 | lambda2 = 0.0e+00
+   lecture stricte : a tenue (part min 0.9692) ; b tenue (plus grand ecart 4.38 %, prefacteur 1.046) ; c tenue (T/(kappa/2pi) = 0.9286) ; droite par l'origine : T0/(kappa/2pi) = 0.9501, ecart 4.4 %
+   lecture toleree : a tenue (part min 0.9698) ; b tenue (plus grand ecart 4.84 %, prefacteur 1.042) ; c tenue (T/(kappa/2pi) = 0.9302) ; droite par l'origine : T0/(kappa/2pi) = 0.9500, ecart 4.5 % ; c_b'/c_b0 = 1.000046
+   controle 3 : lambda2 = 0.0e+00 ; 0.0e+00 ; 0.0e+00 ; seuil 0,01 ; tenu
+   controle 4 : R au pas 1/24 contre 1/12 : 0.36687 contre 0.36708 (-0.06 % ; phases -0.01 et -0.11 %) ; 0.16780 contre 0.16827 (-0.28 % ; phases -0.33 et -0.25 %) ; 0.08752 contre 0.08824 (-0.82 % ; phases -0.99 et -0.62 %) ; seuil 2 % ; tenu
+      au pas 1/24, lecture stricte : part min 0.9688 ; ecart b 4.30 % ; T/(kappa/2pi) = 0.9247
+   relectures decalees (non exigees ; fenetres nominales) :
+      U -0.3 % : stricte : part 0.899, b 17.7 %, T/TH 0.911 (tenue / non tenue / tenue) | toleree : part 0.953, b 5.9 %, T/TH 0.913 (tenue / tenue / tenue), c_b'/c_b nominal 0.99851
+      U -0.1 % : stricte : part 0.967, b 9.5 %, T/TH 0.939 (tenue / tenue / tenue) | toleree : part 0.965, b 5.2 %, T/TH 0.928 (tenue / tenue / tenue), c_b'/c_b nominal 0.99953
+      U +0.1 % : stricte : part 0.959, b 1.8 %, T/TH 0.905 (tenue / tenue / tenue) | toleree : part 0.973, b 4.4 %, T/TH 0.928 (tenue / tenue / tenue), c_b'/c_b nominal 1.00056
+      U +0.3 % : stricte : part 0.891, b 19.1 %, T/TH 0.823 (tenue / non tenue / non tenue) | toleree : part 0.975, b 3.2 %, T/TH 0.909 (tenue / tenue / tenue), c_b'/c_b nominal 1.00161
+      cb -0.3 % : stricte : part 0.712, b 47.4 %, T/TH 0.786 (non tenue / manque nettement / non tenue) | toleree : part 0.970, b 4.8 %, T/TH 0.930 (tenue / tenue / tenue), c_b'/c_b nominal 1.00005
+      cb -0.1 % : stricte : part 0.930, b 7.2 %, T/TH 0.887 (tenue / tenue / tenue) | toleree : part 0.970, b 4.8 %, T/TH 0.930 (tenue / tenue / tenue), c_b'/c_b nominal 1.00005
+      cb +0.1 % : stricte : part 0.947, b 13.2 %, T/TH 0.948 (tenue / tenue / tenue) | toleree : part 0.970, b 4.8 %, T/TH 0.930 (tenue / tenue / tenue), c_b'/c_b nominal 1.00005
+      cb +0.3 % : stricte : part 0.745, b 27.2 %, T/TH 0.854 (non tenue / non tenue / tenue) | toleree : part 0.970, b 4.8 %, T/TH 0.930 (tenue / tenue / tenue), c_b'/c_b nominal 1.00005
+   stabilite : 36 tirs, tous stables : True (plus grand c_max dt = 0.1250)
+Temoin positif : a, b, c dans les deux lectures aux trois niveaux : TENU ; controle 3 : TENU ; controle 4 : TENU
+
+== Fronts imposes aux vitesses nominales de la grille (W = 0,5, c_b = 1,5, sans pertes, pas 1/12 ; rapportes, non exiges) ==
+Temoin positif, niveau « front a U_saut de m = 0.5 » : U = 1.274755, c_b = 1.5, W = 0.5, kappa = 0.490290, w_lim = 0.16701
+   omega_p = 0.1812 (w = 0.05010) ; t0 = 461.6667 ; T_f = 67.60 ; battements 2.15 / 0.94 / 1.21 ; lisible ; part a blanc 0.390
+      stricte : R = 0.49076 (sin 0.48656, cos 0.49496) ; part a 0.99777 (sin 0.99896, cos 0.99777) ; R ramene au passage 0.49076 ; non corrige des pertes 0.49076 | toleree : R = 0.50265 ; part a 0.99792
+   omega_p = 0.2988 (w = 0.08350) ; t0 = 464.5000 ; T_f = 52.23 ; battements 2.88 / 1.13 / 1.76 ; lisible ; part a blanc 0.309
+      stricte : R = 0.29329 (sin 0.28840, cos 0.29818) ; part a 0.99719 (sin 0.99738, cos 0.99719) ; R ramene au passage 0.29329 ; non corrige des pertes 0.29329 | toleree : R = 0.29439 ; part a 0.99703
+   omega_p = 0.4118 (w = 0.11691) ; t0 = 468.6667 ; T_f = 36.11 ; battements 3.00 / 1.02 / 1.97 ; lisible ; part a blanc 0.318
+      stricte : R = 0.16142 (sin 0.15910, cos 0.16374) ; part a 0.99591 (sin 0.99591, cos 0.99663) ; R ramene au passage 0.16142 ; non corrige des pertes 0.16142 | toleree : R = 0.16157 ; part a 0.99618
+   lecture stricte : a tenue (part min 0.9959) ; b tenue (plus grand ecart 2.78 %, prefacteur 1.146) ; c non tenue (T/(kappa/2pi) = 0.7699) ; droite par l'origine : T0/(kappa/2pi) = 0.8445, ecart 5.0 %
+   lecture toleree : a tenue (part min 0.9962) ; b tenue (plus grand ecart 2.19 %, prefacteur 1.190) ; c non tenue (T/(kappa/2pi) = 0.7543) ; droite par l'origine : T0/(kappa/2pi) = 0.8484, ecart 7.1 % ; c_b'/c_b0 = 0.999883
+Temoin positif, niveau « front a U_saut de m = 0.75 » : U = 1.252741, c_b = 1.5, W = 0.5, kappa = 0.494952, w_lim = 0.19221
+   omega_p = 0.2258 (w = 0.05766) ; t0 = 462.5000 ; T_f = 79.98 ; battements 2.49 / 1.08 / 1.41 ; lisible ; part a blanc 0.334
+      stricte : R = 0.45255 (sin 0.44565, cos 0.45944) ; part a 0.99840 (sin 0.99866, cos 0.99840) ; R ramene au passage 0.45255 ; non corrige des pertes 0.45255 | toleree : R = 0.45013 ; part a 0.99854
+   omega_p = 0.3697 (w = 0.09611) ; t0 = 467.0000 ; T_f = 61.48 ; battements 3.33 / 1.28 / 2.04 ; lisible ; part a blanc 0.279
+      stricte : R = 0.25807 (sin 0.25682, cos 0.25933) ; part a 0.99745 (sin 0.99745, cos 0.99771) ; R ramene au passage 0.25807 ; non corrige des pertes 0.25807 | toleree : R = 0.25673 ; part a 0.99764
+   omega_p = 0.5051 (w = 0.13455) ; t0 = 473.3333 ; T_f = 42.35 ; battements 3.46 / 1.15 / 2.30 ; lisible ; part a blanc 0.280
+      stricte : R = 0.13616 (sin 0.13314, cos 0.13917) ; part a 0.99602 (sin 0.99602, cos 0.99731) ; R ramene au passage 0.13616 ; non corrige des pertes 0.13616 | toleree : R = 0.13648 ; part a 0.99604
+   lecture stricte : a tenue (part min 0.9960) ; b tenue (plus grand ecart 2.63 %, prefacteur 1.129) ; c non tenue (T/(kappa/2pi) = 0.8126) ; droite par l'origine : T0/(kappa/2pi) = 0.8764, ecart 4.4 %
+   lecture toleree : a tenue (part min 0.9960) ; b tenue (plus grand ecart 2.37 %, prefacteur 1.115) ; c non tenue (T/(kappa/2pi) = 0.8179) ; droite par l'origine : T0/(kappa/2pi) = 0.8754, ecart 4.0 % ; c_b'/c_b0 = 0.999891
+Temoin positif, niveau « front a U_saut de m = 1 » : U = 1.241547, c_b = 1.5, W = 0.5, kappa = 0.494406, w_lim = 0.20548
+   omega_p = 0.2518 (w = 0.06164) ; t0 = 463.1667 ; T_f = 86.91 ; battements 2.67 / 1.15 / 1.52 ; lisible ; part a blanc 0.314
+      stricte : R = 0.43065 (sin 0.42530, cos 0.43600) ; part a 0.99847 (sin 0.99872, cos 0.99847) ; R ramene au passage 0.43065 ; non corrige des pertes 0.43065 | toleree : R = 0.42688 ; part a 0.99882
+   omega_p = 0.4104 (w = 0.10274) ; t0 = 468.6667 ; T_f = 66.64 ; battements 3.55 / 1.36 / 2.20 ; lisible ; part a blanc 0.263
+      stricte : R = 0.23932 (sin 0.23467, cos 0.24396) ; part a 0.99721 (sin 0.99721, cos 0.99823) ; R ramene au passage 0.23932 ; non corrige des pertes 0.23932 | toleree : R = 0.23983 ; part a 0.99724
+   omega_p = 0.5573 (w = 0.14384) ; t0 = 476.3333 ; T_f = 45.82 ; battements 3.70 / 1.22 / 2.48 ; lisible ; part a blanc 0.263
+      stricte : R = 0.12400 (sin 0.12399, cos 0.12401) ; part a 0.99642 (sin 0.99642, cos 0.99747) ; R ramene au passage 0.12400 ; non corrige des pertes 0.12400 | toleree : R = 0.12421 ; part a 0.99661
+   lecture stricte : a tenue (part min 0.9964) ; b tenue (plus grand ecart 2.36 %, prefacteur 1.108) ; c non tenue (T/(kappa/2pi) = 0.8390) ; droite par l'origine : T0/(kappa/2pi) = 0.8923, ecart 3.8 %
+   lecture toleree : a tenue (part min 0.9966) ; b tenue (plus grand ecart 2.75 %, prefacteur 1.092) ; c non tenue (T/(kappa/2pi) = 0.8461) ; droite par l'origine : T0/(kappa/2pi) = 0.8922, ecart 3.6 % ; c_b'/c_b0 = 0.999881
+Temoin positif, niveau « front a U_saut de m = 1.5 » : U = 1.230334, c_b = 1.5, W = 0.5, kappa = 0.491889, w_lim = 0.21907
+   omega_p = 0.2804 (w = 0.06572) ; t0 = 464.0000 ; T_f = 94.36 ; battements 2.84 / 1.22 / 1.63 ; lisible ; part a blanc 0.301
+      stricte : R = 0.40880 (sin 0.40812, cos 0.40949) ; part a 0.99860 (sin 0.99872, cos 0.99860) ; R ramene au passage 0.40880 ; non corrige des pertes 0.40880 | toleree : R = 0.40864 ; part a 0.99888
+   omega_p = 0.4543 (w = 0.10954) ; t0 = 470.6667 ; T_f = 72.17 ; battements 3.79 / 1.43 / 2.35 ; lisible ; part a blanc 0.251
+      stricte : R = 0.22069 (sin 0.21863, cos 0.22274) ; part a 0.99744 (sin 0.99744, cos 0.99821) ; R ramene au passage 0.22069 ; non corrige des pertes 0.22069 | toleree : R = 0.22123 ; part a 0.99723
+   omega_p = 0.6127 (w = 0.15335) ; t0 = 480.0000 ; T_f = 49.52 ; battements 3.94 / 1.28 / 2.66 ; lisible ; part a blanc 0.252
+      stricte : R = 0.11122 (sin 0.10911, cos 0.11334) ; part a 0.99617 (sin 0.99617, cos 0.99781) ; R ramene au passage 0.11122 ; non corrige des pertes 0.11122 | toleree : R = 0.11125 ; part a 0.99659
+   lecture stricte : a tenue (part min 0.9962) ; b tenue (plus grand ecart 2.32 %, prefacteur 1.098) ; c tenue (T/(kappa/2pi) = 0.8599) ; droite par l'origine : T0/(kappa/2pi) = 0.9069, ecart 3.6 %
+   lecture toleree : a tenue (part min 0.9966) ; b tenue (plus grand ecart 2.49 %, prefacteur 1.098) ; c tenue (T/(kappa/2pi) = 0.8603) ; droite par l'origine : T0/(kappa/2pi) = 0.9073, ecart 3.6 % ; c_b'/c_b0 = 0.999881
+
+== Tirs de comparaison communs (impulsion seule) ==
+Tir commun, impulsion seule m = 1, echelon 4/9, racine Qb=200, pas 1/12 -> commun_impulsion.npz : max V267 = 1.731761277 ; V267(t=300) = 1.207576617 ; V267(430) = 1.228563135 ; somme des charges finales 317.514083501 ; stable : True (c_max = 1.8495)
+   mesures de la section 6 (indicatives, pour la comparaison croisee) : etat None ; U = 1.224206 (U_saut 1.241547) ; V_h = 0.498681 ; U 64-165 1.236991, 166-267 1.213319, 267-389 1.199503, trois prises 1.224865 ; kappa = 0.401088 (de 0.3704 a 0.4493 ; cellule 267 : 0.3704) ; c_b0 = 1.443406 ; palier 1.08342, derive +0.12982, demi-excursion 0.7323 ; passage a la cellule 267 a t = 246.860529 ; passages par le niveau jusqu'a la fin du tir, le premier compris : 9
+Tir commun, impulsion seule m = 1, echelon 4/9, sans pertes, pas 1/12 -> commun_impulsion_sans_pertes.npz : max V267 = 2.966684953 ; V267(t=300) = 2.167875274 ; V267(430) = 0.887028799 ; somme des charges finales 310.201376090 ; stable : True (c_max = 2.0525)
+   mesures de la section 6 (indicatives, pour la comparaison croisee) : etat None ; U = 1.311179 (U_saut 1.241547) ; V_h = 0.719191 ; U 64-165 1.309286, 166-267 1.312625, 267-389 1.313814, trois prises 1.310936 ; kappa = 0.627297 (de 0.6153 a 0.6325 ; cellule 267 : 0.6321) ; c_b0 = 1.447650 ; palier 1.09569, derive +0.17348, demi-excursion 1.4491 ; passage a la cellule 267 a t = 235.200233 ; passages par le niveau jusqu'a la fin du tir, le premier compris : 99
+
+== Cout mesure (un processus) ==
+   epreuve onde libre : 3 tirs, 0.4 s, 0.13 s par tir, 17.1 microsecondes par pas
+   controle 1 : 6 tirs, 0.2 s, 0.03 s par tir, 13.0 microsecondes par pas
+   controle 2 : 15 tirs, 7.2 s, 0.48 s par tir, 30.0 microsecondes par pas
+   controle 5a : 2 tirs, 0.5 s, 0.23 s par tir, 20.0 microsecondes par pas
+   controle 5b : 8 tirs, 1.2 s, 0.15 s par tir, 11.4 microsecondes par pas
+   temoin positif, pas 1/12 : 120 tirs, 36.2 s, 0.30 s par tir, 28.7 microsecondes par pas
+   temoin positif, pas 1/24 : 36 tirs, 21.8 s, 0.61 s par tir, 28.7 microsecondes par pas
+   impulsion seule (commun) : 2 tirs, 0.4 s, 0.21 s par tir, 40.6 microsecondes par pas
+   en tout : 192 tirs, 67.9 s de tir, 127.9 s avec les lectures
+
+== Bilan ==
+   controle_1 : tenu
+   controle_2 : tenu
+   controle_5a : tenu
+   controle_5b : tenu
+   temoin_positif_abc : tenu
+   temoin_controle_3 : tenu
+   temoin_controle_4 : tenu
+   stabilite (dt < 1/c_max verifiee apres coup sur chaque tir) : 192 tirs, tous stables : True ; hors domaine : 0
+   tous les garde-fous de l'etape 1 tenus : True

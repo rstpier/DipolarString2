@@ -4367,3 +4367,76 @@ de R139, faite sur un modèle publié et une seule maille ; après le premier la
 (`matter/rebuild/R151_premier_lancement.txt`), l'affichage a été retouché et des bornes de non-régression ajoutées, puis
 à l'inscription le script a été renommé et a reçu un bloc d'information sans contrôle, sans que changent les données, le
 modèle, la mesure d'écart ni les seuils ; aucun spécialiste n'a relu ce calcul.
+
+**R152 — Le front que l'impulsion forme elle-même, sur la ligne à diodes (calcul du 24 décembre 2026).**
+Question examinée : R140 et R141 lisent la loi de conversion d'un horizon analogue sur une ligne dont le front est
+imposé, cellule par cellule, par une commande extérieure. Une forte impulsion en échelon, lancée dans une ligne de
+bobines et de diodes à capacité variable, forme d'elle-même un front raide : ce front convertit-il une petite onde
+en deux raies dont le rapport suit la même loi, assez nettement pour qu'un banc à une seule impulsion la lise ?
+Pièces : `matter/rebuild/R152/` (critère, additif en deux versions, précisions, code scellé, résultats,
+compléments). Script sans bibliothèque externe : `matter/rebuild/ds_self_formed_front.py`, 30/30.
+*A. Le critère, écrit avant.* Critère gelé le 22 décembre (empreinte `2bff6430…6cc6`) : 400 cellules au plus ;
+quatre lois de capacité (m = 0,5 ; 0,75 ; 1 ; 1,5) ; deux échelons (capacité abaissée à 4/9 et à 0,64 de sa valeur
+au repos) ; cinq niveaux de pertes ; trois fréquences de sonde ; soit 120 cas. OUI si, dans un montage à pertes
+réalistes, les deux raies font au moins 80 % du signal converti (a), suivent une exponentielle à 15 % près (b),
+de température égale à κ/2π à 15 % près (c), avec une sonde encore proportionnelle à 1 % de l'échelon (d) ; NON si
+a ou b manque nettement partout. Attendu écrit d'avance : non, avec une chance sur cinq que la loi sorte. Un
+additif précise le montage, la lecture et la règle d'ensemble ; il ajoute une grille B, aux fréquences recalées sur
+la bande mesurée, la grille gelée (A) ne pouvant pas rendre OUI : aux trois fréquences gelées la raie basse
+n'existe que pour 11 couples sur 24. Huit relecteurs indépendants ont relu l'additif avant son scellement : son
+contrôle du pas de temps échouait sur un front connu, ce qui aurait arrêté le calcul sans issue ; le pas de la
+grille est passé de 1/6 à 1/12 et chaque cas est tiré à deux phases de sonde.
+*B. Un protocole clos, puis repris.* La version 1 de l'additif a été close par « pas d'issue » à sa première étape,
+comme elle le prévoyait : le contrôle du soliton traversé par une sonde n'était tenu par aucun des trois codes
+écrits indépendamment, sa fenêtre de mesure contenant une part de la sonde que le soliton n'avait pas traversée.
+Aucun tir avec sonde sur la ligne à échelon n'avait été fait. La version 2, datée, ramène cette fenêtre de
+t_c + 60 à t_c + 40, sans toucher aux tolérances ; le contrôle y tient de peu (0,88 % pour 1 %).
+*C. Contrôles.* Trois codes écrits sans se lire depuis l'additif seul s'accordent à 1,6·10⁻¹³ sur les tirs et à
+1,1·10⁻⁸ sur les lectures. Raccord à R141 : rapports retrouvés à 0,06 % (seuil 5 %). Charge conservée à 4·10⁻¹⁵ ;
+défaut d'énergie extrapolé à pas nul de 3,4·10⁻⁸ au plus. Soliton exact du réseau de Toda : vitesse à 9·10⁻⁶.
+Témoin positif, front imposé de R141 sur 400 cellules, trois niveaux de pertes : raies à 97 % du signal au moins,
+T/(κ/2π) = 0,92 à 0,93 ; rapport stable à 0,84 % entre les pas 1/12 et 1/24. Le code a été scellé par empreinte
+avant le premier tir avec sonde sur la ligne à échelon.
+*D. Ce que l'impulsion forme.* Dans les 30 configurations sans pertes ou à pertes en racine de la fréquence, un
+bord se forme avec un horizon : sa vitesse U reste sous la vitesse d'onde derrière lui (U/c_b⁰ de 0,83 à 0,92 pour
+les seize unités à pertes réalistes). Les
+dix configurations à résistance constante n'ont pas de bord mesurable. Avec des pertes réalistes le bord n'est pas
+stationnaire : il va 1,3 à 4,9 % sous la vitesse de saut et ralentit de 1,1 à 2,2 % entre les deux moitiés de la
+ligne. Sans pertes, la tête va à 1,309 à 1,326 (échelon 4/9), pour 1,315 attendu.
+*E. Le résultat.* **Issue A : CONDITIONNEL. Issue B : CONDITIONNEL.** Dans chaque grille, 0 unité tenue, 0 qui
+manque nettement, 16 indéterminées. Les deux codes de l'étape 4 rendent les mêmes issues, les mêmes catégories pour
+les 32 unités et les mêmes états pour les 240 cas (2 320 tirs) ; la règle refaite à la main aussi. L'échelon 0,64
+n'a aucune fréquence lisible sur 400 cellules, comme annoncé. À l'échelon 4/9, quatre unités de la grille B ont
+trois fréquences lisibles : en lecture stricte les deux raies n'y font que 32 à 41 % du signal, et T/(κ/2π) vaut
+0,18 à 0,28 ; la lecture tolérée, qui ajuste la vitesse d'onde arrière à ±2 %, y bute au bout de sa plage, et la
+règle écrite d'avance lui ôte alors toute valeur. La loi ne sort pas ; l'attendu « non » n'est pas tranché. Le
+garde-fou du témoin négatif (réseau de Toda sans pertes) n'a pas été éprouvé, ses fréquences étant illisibles.
+Trois vérifications adverses n'ont pas réfuté l'issue : relecture des 240 enregistrements par une lecture écrite
+de zéro (mêmes nombres à 5·10⁻⁹) ; ordre des opérations d'après les dates des fichiers ; impulsions refaites par
+un intégrateur d'ordre 4 du temps continu (U à 10⁻⁵). L'une note que, cherchée hors de la plage écrite, la lecture
+tolérée trouverait son minimum à 1,025 à 1,032 fois c_b⁰, avec des raies à 58 à 78 % du signal : ni tenue, ni
+manque net.
+*F. Compléments déclarés d'avance, hors issue* (3 456 tirs, deux codes d'accord à 2·10⁻¹¹). Ligne de 1 200 cellules :
+les 32 unités ont trois fréquences lisibles, le manque de place est levé ; en racine de la fréquence la lecture
+tolérée reste au bout de sa plage dans les 16 unités, et les raies font 12 à 39 % du signal en lecture stricte ;
+en frottement interne (résistance en parallèle des bobines), où le bord est stationnaire à 0,4 % près, aucune
+lecture n'est au bout de sa plage et 6 unités sur 16 manquent nettement, aucune n'étant tenue. Front imposé
+apparié, de mêmes vitesse, raideur et pertes que le bord mesuré, sur 400 cellules : la même chaîne y lit la loi
+pour les quatre unités lisibles (raies à 97 à 99 %, T/(κ/2π) = 0,86 à 0,96), là où le bord auto-formé donne 0,18 à
+0,28. Bord sans oscillation (frottement interne fort, un seul passage par le niveau d'horizon) : les raies sont
+nettes (97 à 99 %) et suivent une exponentielle, mais de température 0,53 à 0,59 fois κ/2π, sans explication
+établie ici.
+**Verdict : CONDITIONNEL selon la règle écrite d'avance ; aucune unité à bord auto-formé ne tient la loi, dans la
+grille ni dans aucun complément (72 montages à pertes en tout).** Là où la comparaison peut se faire, c'est le
+bord formé par l'impulsion, et non la lecture, qui est en cause : un front net de mêmes paramètres est lu. Le
+chemin C reste de côté ; pour un banc, le front imposé de R140 et R141 reste le seul montage dont la lecture est
+montrée. Aucun nombre de la CD n'entre dans ce calcul ; il ne dit rien du vide ; la loi est connue ; pas de
+découverte. Limites : le critère et l'additif n'ont pas été déposés au dossier avant le calcul, leur antériorité
+repose sur les heures et les empreintes notées pendant le travail ; la règle interdit de dire « non », et le
+constat ci-dessus est une lecture hors règle ; sur la ligne longue, aux pertes les plus fortes (Qb = 100), la chaîne
+ne lit plus même un front imposé (exploration non déclarée d'avance), si bien que ces huit unités ne disent rien
+du bord ; la lecture suppose un bord uniforme et ne suit pas sa dérive ; le contrôle du pas de temps n'a été exercé
+sur aucune unité des grilles, la règle ne rejouant que les unités tenues ou manquées ; trois nombres des compléments
+tiennent à moins de 1 % d'un seuil ; aucune pièce réelle n'est modélisée (tolérances, résistance en continu des
+bobines, pertes des diodes, charge de la prise) ; le script du dossier ne refait qu'un sous-ensemble, le calcul
+entier demandant le code de `matter/rebuild/R152/code/` ; aucun spécialiste n'a relu ce calcul.

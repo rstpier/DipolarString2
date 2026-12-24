@@ -1,0 +1,1380 @@
+{
+ "A": [
+  {
+   "nom": "m0.5_r4sur9_racine_Qb200",
+   "m": 0.5,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 1,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    null,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.9279951759338076,
+    "part_translation_au_denominateur_min": 0.06439097127194295,
+    "ecart_U_moities": -0.016460835036298693
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.5_r4sur9_racine_Qb100",
+   "m": 0.5,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 1,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.047734420681075404,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 1.1848932995382062,
+    "part_translation_au_denominateur_min": 0.048599077854281934,
+    "ecart_U_moities": -0.02029306257583241
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r4sur9_racine_Qb200",
+   "m": 0.75,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 1,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.017109217741160948,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.9727726178687208,
+    "part_translation_au_denominateur_min": 0.06892216593295167,
+    "ecart_U_moities": -0.018200764277230497
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r4sur9_racine_Qb100",
+   "m": 0.75,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    null
+   ],
+   "R": [
+    0.21230008717802484,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.33225239940860596,
+    "part_translation_au_denominateur_min": 0.045520279147879164,
+    "ecart_U_moities": -0.021395712888412355
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r4sur9_racine_Qb200",
+   "m": 1,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 1,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.022717196108522297,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.5059690757660077,
+    "part_translation_au_denominateur_min": 0.13822086051721308,
+    "ecart_U_moities": -0.019136923184220334
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r4sur9_racine_Qb100",
+   "m": 1,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    null
+   ],
+   "R": [
+    0.49663099576703934,
+    0.0016757345442562327,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.20775912950219982,
+    "part_translation_au_denominateur_min": 0.15747767867422366,
+    "ecart_U_moities": -0.0219003993806407
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r4sur9_racine_Qb200",
+   "m": 1.5,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 1,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    null
+   ],
+   "R": [
+    0.09317945513425926,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.3138583390071872,
+    "part_translation_au_denominateur_min": 0.36142782495452713,
+    "ecart_U_moities": -0.0201083166444308
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r4sur9_racine_Qb100",
+   "m": 1.5,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    null
+   ],
+   "R": [
+    0.6138278735925531,
+    0.005636540166500138,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.09394954858400173,
+    "part_translation_au_denominateur_min": 0.07821510902885385,
+    "ecart_U_moities": -0.02234779715184565
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.5_r0.64_racine_Qb200",
+   "m": 0.5,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    null,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.010871676127675589
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.5_r0.64_racine_Qb100",
+   "m": 0.5,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.00533689373362923,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.015221295207561991
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r0.64_racine_Qb200",
+   "m": 0.75,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    null,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.011902425329547772
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r0.64_racine_Qb100",
+   "m": 0.75,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.013233337226252712,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.015736844779769
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r0.64_racine_Qb200",
+   "m": 1,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    null,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.012440542190780168
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r0.64_racine_Qb100",
+   "m": 1,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.019610177907247877,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.01596586990728399
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r0.64_racine_Qb200",
+   "m": 1.5,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    null,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.01299301819595422
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r0.64_racine_Qb100",
+   "m": 1.5,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    null,
+    null
+   ],
+   "R": [
+    0.03790131380894672,
+    null,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.016170515125272344
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  }
+ ],
+ "B": [
+  {
+   "nom": "m0.5_r4sur9_racine_Qb200",
+   "m": 0.5,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.7511121205480666,
+    0.04619087117906622,
+    0.006538465425428033
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 1.7835176251908769,
+    "part_translation_au_denominateur_min": 0.11678594427643271,
+    "ecart_U_moities": -0.016460835036298693
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.5_r4sur9_racine_Qb100",
+   "m": 0.5,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    1.0588192625640258,
+    0.15172611363120098,
+    0.01311557866588868
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.9672601886143821,
+    "part_translation_au_denominateur_min": 0.06636192527619222,
+    "ecart_U_moities": -0.02029306257583241
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r4sur9_racine_Qb200",
+   "m": 0.75,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    1.9732943839651587,
+    0.10057530116675045,
+    0.01029589985769431
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.7952111247760193,
+    "part_translation_au_denominateur_min": 0.0773600275445199,
+    "ecart_U_moities": -0.018200764277230497
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r4sur9_racine_Qb100",
+   "m": 0.75,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 3,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non tenue",
+    "c": "non tenue",
+    "d": "tenue"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "manque nettement",
+    "c": "non tenue",
+    "d": "tenue",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    4.3995856077631945,
+    0.21557774659056417,
+    0.0062262685098817
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.2302176057870946,
+    "part_translation_au_denominateur_min": 0.05709769898306542,
+    "ecart_U_moities": -0.021395712888412355
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r4sur9_racine_Qb200",
+   "m": 1,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 2,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    1.201800481482292,
+    0.06679045674949931,
+    0.01004455268071544
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.4405113607459335,
+    "part_translation_au_denominateur_min": 0.10981319969617308,
+    "ecart_U_moities": -0.019136923184220334
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r4sur9_racine_Qb100",
+   "m": 1,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 3,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "manque nettement",
+    "c": "non tenue",
+    "d": "tenue"
+   },
+   "toleree": {
+    "a": "manque nettement",
+    "b": "manque nettement",
+    "c": "non tenue",
+    "d": "tenue",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.932283370591092,
+    0.21139218238156943,
+    0.004796571887272622
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.039836031576797215,
+    "part_translation_au_denominateur_min": 0.08900841306643813,
+    "ecart_U_moities": -0.0219003993806407
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r4sur9_racine_Qb200",
+   "m": 1.5,
+   "r": 0.4444444444444444,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 3,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "tenue",
+    "c": "non tenue",
+    "d": "tenue"
+   },
+   "toleree": {
+    "a": "manque nettement",
+    "b": "non tenue",
+    "c": "non tenue",
+    "d": "tenue",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    3.1935361188551394,
+    0.15429697931027528,
+    0.00729759184420116
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.018398861520161965,
+    "part_translation_au_denominateur_min": 0.06094620068100148,
+    "ecart_U_moities": -0.0201083166444308
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r4sur9_racine_Qb100",
+   "m": 1.5,
+   "r": 0.4444444444444444,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 3,
+   "stricte": {
+    "a": "manque nettement",
+    "b": "manque nettement",
+    "c": "non tenue",
+    "d": "tenue"
+   },
+   "toleree": {
+    "a": "manque nettement",
+    "b": "tenue",
+    "c": "tenue",
+    "d": "tenue",
+    "au_bord": true
+   },
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    4.57281688674296,
+    0.34265291130555336,
+    0.005556839059921094
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": 0.12456138096553962,
+    "part_translation_au_denominateur_min": 0.06889063245131044,
+    "ecart_U_moities": -0.02234779715184565
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.5_r0.64_racine_Qb200",
+   "m": 0.5,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.35083098791516915,
+    0.053568615047545794,
+    0.009556528482212187
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.010871676127675589
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.5_r0.64_racine_Qb100",
+   "m": 0.5,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.1561367299362739,
+    0.2606750436517511,
+    0.008832656347698956
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.015221295207561991
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r0.64_racine_Qb200",
+   "m": 0.75,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    5.732429140570885,
+    0.0234891393642252,
+    0.005477534335937764
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.011902425329547772
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m0.75_r0.64_racine_Qb100",
+   "m": 0.75,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.18618731022024781,
+    0.06372175346294208,
+    0.004066823005663777
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.015736844779769
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r0.64_racine_Qb200",
+   "m": 1,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.5584944464018909,
+    0.03648849455914413,
+    0.0034543507397629325
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.012440542190780168
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1_r0.64_racine_Qb100",
+   "m": 1,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.21622741412650281,
+    0.0519221952541393,
+    0.0023597933701979684
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.01596586990728399
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r0.64_racine_Qb200",
+   "m": 1.5,
+   "r": 0.64,
+   "Qb": 200,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.3097679472311853,
+    0.05989183967641641,
+    null
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.01299301819595422
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  },
+  {
+   "nom": "m1.5_r0.64_racine_Qb100",
+   "m": 1.5,
+   "r": 0.64,
+   "Qb": 100,
+   "etat": null,
+   "n_lisibles": 0,
+   "stricte": {
+    "a": "non tenue",
+    "b": "non evaluable",
+    "c": "non evaluable",
+    "d": "non evaluable"
+   },
+   "toleree": null,
+   "controle3": [
+    true,
+    true,
+    true
+   ],
+   "R": [
+    0.2644472268418009,
+    0.040946137713065156,
+    0.0017773765974952596
+   ],
+   "mentions": {
+    "niveau_de_la_loi_tenu": false,
+    "basse_sur_residu_min": null,
+    "part_translation_au_denominateur_min": null,
+    "ecart_U_moities": -0.016170515125272344
+   },
+   "pas_moitie": null,
+   "categorie": {
+    "categorie": "indeterminee",
+    "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+    "par": null,
+    "categorie_au_pas_1_12": "indeterminee",
+    "categorie_au_pas_1_24": null,
+    "mouvement_R": null
+   }
+  }
+ ]
+}

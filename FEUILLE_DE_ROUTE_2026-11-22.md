@@ -317,6 +317,12 @@ l'analogie sur une ligne électrique date de 2005, et le même effet a déjà é
 et dans un gaz d'atomes froids (2015). Seule la mesure sur une ligne électrique serait une première, sans physique
 nouvelle. R140 et R141 restent au dossier ; rien n'est acheté ni monté. Ce chemin peut être rouvert par l'auteur.
 
+**Calcul du 24 décembre 2026 (R152).** Question : un banc plus simple, où une seule forte impulsion forme elle-même
+son front dans une ligne à diodes, lirait-il la même loi ? Critère écrit avant le calcul. Le bord se forme et a un
+horizon, mais aucune unité à pertes réalistes ne tient la loi ; issue CONDITIONNEL selon la règle écrite d'avance ; un
+front imposé de mêmes paramètres est lu par la même chaîne. Le front imposé de R140 et R141 reste le seul montage dont
+la lecture est montrée. Pas de découverte ; le chemin reste de côté.
+
 ---
 
 ## 7. Comparatif

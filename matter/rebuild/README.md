@@ -11,6 +11,11 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision du 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_self_formed_front.py` — R152 : le front qu'une forte impulsion forme d'elle-même sur une ligne à diodes, avec un
+  critère écrit avant le calcul et les pièces du calcul entier dans `R152/` (additif, code scellé, résultats,
+  compléments). Le bord a un horizon ; aucune unité à pertes réalistes ne tient la loi de conversion ; issue
+  CONDITIONNEL selon la règle écrite d'avance. Un front imposé de mêmes paramètres est lu par la même chaîne. Le script
+  ne refait qu'un sous-ensemble, sans bibliothèque externe. 30/30.
 - `ds_half_width_rule.py` — R151 : l'écart de 31 MeV devant la règle publiée de la demi-largeur, avec un critère écrit
   avant le calcul (`R151_CRITERE.md`), la lecture des publications (`R151_PUBLICATIONS.md`) et la sortie du premier
   lancement (`R151_premier_lancement.txt`). L'écart est connu des publications et n'y est pas expliqué. Sur les 21 états

@@ -169,6 +169,13 @@
 - 22 décembre : le sommaire du site, le README, la feuille de route et la page du 13 décembre
   reçoivent ce résultat ; les 132 scripts du dossier qui tournent dans la session de travail ont été
   relancés, sans échec, les 14 autres demandant une bibliothèque de calcul absente
+- 24 décembre, calcul du front auto-formé (R152, critère écrit avant, additif relu par huit relecteurs
+  avant son scellement) : sur une ligne à diodes simulée, une forte impulsion forme un bord qui a un
+  horizon ; un premier protocole est clos sans issue par un contrôle mal bâti, puis repris, daté ;
+  issue CONDITIONNEL dans les deux grilles ; aucune unité à pertes réalistes ne tient la loi, dans la
+  grille ni dans les compléments ; un front imposé de mêmes paramètres est lu par la même chaîne ;
+  pas de découverte ; le chemin C reste de côté
+- 24 décembre : la page d'accueil du site s'ouvre sur l'état du jour
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

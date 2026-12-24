@@ -424,7 +424,10 @@ Les deux premiers calculs à refaire à la main sont R127 A (Zwiebach, chapitres
 Le 27 novembre a été lancé le premier pas du chemin C, qui n'est pas une théorie des cordes : la gravité analogue
 sur une ligne de transmission. Le calcul C1 est R140 (`ds_analogue_line.py`, 7/7) ; le banc fini est simulé en R141
 (`ds_analogue_bench.py`, 5/5), qui rectifie les pertes annoncées par R140. Leur état est tenu dans la feuille de
-route, §6. Le même jour, ce chemin a été mis de côté.
+route, §6. Le même jour, ce chemin a été mis de côté. Le 24 décembre un calcul l'a rouvert sur un point (R152,
+`ds_self_formed_front.py`, pièces dans `R152/`) : le front qu'une forte impulsion forme d'elle-même sur une ligne à
+diodes a un horizon, mais aucune unité à pertes réalistes n'y tient la loi ; issue CONDITIONNEL selon la règle écrite
+d'avance. Le chemin reste de côté.
 
 Le 13 décembre, l'état de la CD après ces étapes est rassemblé en une page :
 `../../MISE_A_JOUR_CD_2026-12-13.md` (R142, `ds_update_2026_12.py`). Elle n'ajoute aucun énoncé.

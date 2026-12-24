@@ -77,7 +77,12 @@ releases.
 > width of a resonance as the uncertainty of its mass, applied to the 21 light non-strange states, the spectroscopic
 > tension is 429.4 (+7.5 −7.7) MeV: 1.55 standard deviations below 445 ± 6.7 MeV and 2.33 below 455 ± 8. Not settled
 > by the thresholds written beforehand (below 2 against both: explained; above 3 against both: it holds), so the gap
-> is no longer presented as established. No new claim is made. See
+> is no longer presented as established. On 24 December the analogue path was reopened for one calculation (R152):
+> does a strong pulse, sent into a simulated line of coils and diodes, form by itself a front that converts a small
+> wave according to the known horizon law? The criterion was written beforehand and reviewed before any run. The
+> front does form and does have a horizon, but in none of the units with realistic losses does the law come out:
+> the outcome is CONDITIONAL by the rule written beforehand, while an imposed front with the same parameters is read
+> correctly by the same chain. The law is known physics; this is not a discovery. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

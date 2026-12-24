@@ -1,0 +1,1312 @@
+{
+ "A": {
+  "ensemble": {
+   "decompte": {
+    "tenue": 0,
+    "manque nettement": 0,
+    "indeterminee": 16
+   },
+   "unites": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    }
+   ],
+   "n_unites_trois_lisibles": 0,
+   "mentions": [],
+   "mentions_des_unites_qui_manquent": [],
+   "sans_mention": false,
+   "issue": "CONDITIONNEL",
+   "ce_qui_manque": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable"
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    }
+   ]
+  },
+  "echelon_0.4444": {
+   "decompte": {
+    "tenue": 0,
+    "manque nettement": 0,
+    "indeterminee": 8
+   },
+   "unites": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    }
+   ],
+   "n_unites_trois_lisibles": 0,
+   "mentions": [],
+   "mentions_des_unites_qui_manquent": [],
+   "sans_mention": false,
+   "issue": "CONDITIONNEL",
+   "ce_qui_manque": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable"
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 1,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 1 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    }
+   ]
+  },
+  "echelon_0.6400": {
+   "decompte": {
+    "tenue": 0,
+    "manque nettement": 0,
+    "indeterminee": 8
+   },
+   "unites": [
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    }
+   ],
+   "n_unites_trois_lisibles": 0,
+   "mentions": [],
+   "mentions_des_unites_qui_manquent": [],
+   "sans_mention": false,
+   "issue": "CONDITIONNEL",
+   "ce_qui_manque": [
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    }
+   ]
+  },
+  "reglement_de_l_attendu": {
+   "la_loi_sort": false,
+   "issue_d_ensemble": "CONDITIONNEL",
+   "sans_mention": false,
+   "issue_partielle_echelon_4_9": "CONDITIONNEL",
+   "attendu_non": "non tranche"
+  },
+  "temoin_negatif": {
+   "pour_la_regle": {
+    "trois_lisibles": false,
+    "tient_abc_toleree": false
+   },
+   "detail": [
+    {
+     "echelon": "4sur9",
+     "etat": null,
+     "n_lisibles": 0,
+     "trois_lisibles": false,
+     "tient_abc_toleree": false,
+     "a": null,
+     "b": null,
+     "c": null,
+     "au_bord": false,
+     "pouvoir": "sans pouvoir : le garde-fou n'a pas ete eprouve a cet echelon"
+    },
+    {
+     "echelon": "0.64",
+     "etat": null,
+     "n_lisibles": 0,
+     "trois_lisibles": false,
+     "tient_abc_toleree": false,
+     "a": null,
+     "b": null,
+     "c": null,
+     "au_bord": false,
+     "pouvoir": "sans pouvoir : le garde-fou n'a pas ete eprouve a cet echelon"
+    }
+   ]
+  },
+  "configurations_manquantes": []
+ },
+ "B": {
+  "ensemble": {
+   "decompte": {
+    "tenue": 0,
+    "manque nettement": 0,
+    "indeterminee": 16
+   },
+   "unites": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    }
+   ],
+   "n_unites_trois_lisibles": 4,
+   "mentions": [],
+   "mentions_des_unites_qui_manquent": [],
+   "sans_mention": false,
+   "issue": "CONDITIONNEL",
+   "ce_qui_manque": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    }
+   ]
+  },
+  "echelon_0.4444": {
+   "decompte": {
+    "tenue": 0,
+    "manque nettement": 0,
+    "indeterminee": 8
+   },
+   "unites": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    }
+   ],
+   "n_unites_trois_lisibles": 4,
+   "mentions": [],
+   "mentions_des_unites_qui_manquent": [],
+   "sans_mention": false,
+   "issue": "CONDITIONNEL",
+   "ce_qui_manque": [
+    {
+     "nom": "m0.5_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; a : non tenue ; b : non evaluable ; c : non evaluable ; d : non evaluable ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m0.5_r4sur9_racine_Qb100",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m0.75_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb200",
+     "n_lisibles": 2,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 2 frequence(s) lisible(s) sur 3 ; lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb200",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte"
+    },
+    {
+     "nom": "m1.5_r4sur9_racine_Qb100",
+     "n_lisibles": 3,
+     "categorie": "indeterminee",
+     "motif": "lecture toleree au bord : aucune condition tenue ni manquee ; a ne manque nettement que dans la lecture stricte ; b ne manque nettement que dans la lecture stricte"
+    }
+   ]
+  },
+  "echelon_0.6400": {
+   "decompte": {
+    "tenue": 0,
+    "manque nettement": 0,
+    "indeterminee": 8
+   },
+   "unites": [
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "etat": null,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite",
+     "par": null,
+     "categorie_au_pas_1_12": "indeterminee",
+     "categorie_au_pas_1_24": null,
+     "mouvement_R": null
+    }
+   ],
+   "n_unites_trois_lisibles": 0,
+   "mentions": [],
+   "mentions_des_unites_qui_manquent": [],
+   "sans_mention": false,
+   "issue": "CONDITIONNEL",
+   "ce_qui_manque": [
+    {
+     "nom": "m0.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m0.75_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb200",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    },
+    {
+     "nom": "m1.5_r0.64_racine_Qb100",
+     "n_lisibles": 0,
+     "categorie": "indeterminee",
+     "motif": "lisibilite : 0 frequence(s) lisible(s) sur 3 ; lecture toleree non faite"
+    }
+   ]
+  },
+  "reglement_de_l_attendu": {
+   "la_loi_sort": false,
+   "issue_d_ensemble": "CONDITIONNEL",
+   "sans_mention": false,
+   "issue_partielle_echelon_4_9": "CONDITIONNEL",
+   "attendu_non": "non tranche"
+  },
+  "raison_2": [
+   {
+    "r": 0.4444444444444444,
+    "Qb": 100,
+    "unite_m_1": "indeterminee",
+    "voisines": [
+     "indeterminee",
+     "indeterminee"
+    ],
+    "raison_2": "non tranchee"
+   },
+   {
+    "r": 0.4444444444444444,
+    "Qb": 200,
+    "unite_m_1": "indeterminee",
+    "voisines": [
+     "indeterminee",
+     "indeterminee"
+    ],
+    "raison_2": "non tranchee"
+   },
+   {
+    "r": 0.64,
+    "Qb": 100,
+    "unite_m_1": "indeterminee",
+    "voisines": [
+     "indeterminee",
+     "indeterminee"
+    ],
+    "raison_2": "non tranchee"
+   },
+   {
+    "r": 0.64,
+    "Qb": 200,
+    "unite_m_1": "indeterminee",
+    "voisines": [
+     "indeterminee",
+     "indeterminee"
+    ],
+    "raison_2": "non tranchee"
+   }
+  ],
+  "temoin_negatif": {
+   "pour_la_regle": {
+    "trois_lisibles": false,
+    "tient_abc_toleree": false
+   },
+   "detail": [
+    {
+     "echelon": "4sur9",
+     "etat": null,
+     "n_lisibles": 0,
+     "trois_lisibles": false,
+     "tient_abc_toleree": false,
+     "a": null,
+     "b": null,
+     "c": null,
+     "au_bord": false,
+     "pouvoir": "sans pouvoir : le garde-fou n'a pas ete eprouve a cet echelon"
+    },
+    {
+     "echelon": "0.64",
+     "etat": null,
+     "n_lisibles": 0,
+     "trois_lisibles": false,
+     "tient_abc_toleree": false,
+     "a": null,
+     "b": null,
+     "c": null,
+     "au_bord": false,
+     "pouvoir": "sans pouvoir : le garde-fou n'a pas ete eprouve a cet echelon"
+    }
+   ]
+  },
+  "configurations_manquantes": []
+ }
+}
