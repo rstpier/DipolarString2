@@ -181,7 +181,8 @@
   mécanique quantique, aucun ne tient ; l'image décrit la dualité, sans prédiction propre
 - 25 décembre, relecture du manuscrit V2.9.2 et du théorème d'unicité du nœud de Johns (R154) : le
   théorème tient ; unique sous la symétrie complète du cube ; sous les rotations seules, une famille
-  de nœuds à main existe, sans utilité trouvée
+  de nœuds à main existe, sans utilité trouvée ; cinq thèses lues ensuite : l'existence de quatre
+  solutions est publiée, la famille à main n'y a pas été trouvée
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

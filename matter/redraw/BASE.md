@@ -4511,11 +4511,24 @@ tresse et aucune au nœud : si une main est admise, seule cette cinquième condi
 *E. Utilité.* Aucune trouvée. À dix mailles par longueur d'onde l'erreur de vitesse au pire vaut 0,57 % pour Johns
 et 8,45 % pour θ = 1 : elle passe du second au premier ordre. La perte de la loi de Gauss interdit l'emploi en
 simulation, et le dédoublement, anisotrope, ne représente pas un milieu chiral.
+*F. Ce que disent les publications lues (ajout du 25 décembre).* Cinq thèses en accès libre ont été lues, quatre
+de l'université technique de Munich et une de Virginia Tech. La forme à quatre coefficients y est justifiée « par
+symétrie », sans groupe nommé. Deux d'entre elles écrivent que la solution de Johns est « one of four possible
+solutions » sous cette forme, la charge et l'unitarité (mediaTUM 601502, p. 29 ; mediaTUM 620327, éq. 4.26), et
+renvoient pour les trois autres à un mémoire de 1995 qui n'a pas pu être lu ; ce nombre recoupe les quatre
+solutions de la partie B. Les propriétés S réelle, symétrique, S² = 1 y figurent. N'y figurent pas : la lecture par
+le groupe du cube, les décomptes 16 et 8, le cas des rotations seules, la famille à main et sa dispersion. Un nœud
+dit « rotated » y est décrit : c'est le nœud de Johns dans une base de polarisations tournée de 45°, sans
+paramètre libre, et non la famille S(θ). **Lecture : connu en partie.** Que plusieurs solutions existent est
+publié ; ce que l'entrée précise est le critère qui retient celle de Johns. La famille à main n'a pas été trouvée
+dans ces lectures, ce qui ne l'établit pas comme nouvelle.
 **Verdict : le théorème tient ; sa portée est précisée.** Le nœud de Johns est unique sous la symétrie complète du
 cube avec la seule isotropie continue ; sous les rotations seules il existe une famille à main, écartée par
 l'absence de dédoublement. Pas de découverte : le nœud est de Johns (1987), et la relecture complète du manuscrit
-n'a relevé aucune physique nouvelle. Limites : la bibliographie de la méthode n'a pas pu être lue, les sites des
-revues n'étant pas joignables, si bien que rien ne dit si cette famille est déjà décrite ; les lois en q² sont un
+n'a relevé aucune physique nouvelle. Limites : la bibliographie n'est lue qu'en partie : cinq thèses, dont une sur quelques pages seulement, et
+aucun des articles d'origine (Johns 1987, les dérivations de 1993 à 1997, les nœuds généralisés, les milieux
+chiraux), les sites des revues n'étant pas joignables ; le rapprochement entre les quatre solutions publiées et
+celles de la partie B n'est pas vérifié terme à terme ; les lois en q² sont un
 ajustement numérique à cinq chiffres, non une démonstration ; la matrice est comparée à celle du dossier, non à
 l'article de 1987 élément par élément ; parois, sources et maillage fini ne sont pas étudiés ; aucun spécialiste
 n'a relu ce calcul.
