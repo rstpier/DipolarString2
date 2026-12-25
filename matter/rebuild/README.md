@@ -11,6 +11,8 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision du 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_johns_node_family.py` — R154 : le nœud de Johns, la symétrie miroir et une famille de nœuds à main. Le théorème
+  d'unicité tient ; sa portée est précisée. 56/56.
 - `ds_elastic_quantum.py` — R153 : l'image d'un quantum élastique, étalé ou ramassé selon l'énergie de l'interaction.
   Douze candidats à un nombre distinct de la mécanique quantique : aucun ne tient. 10/10.
 - `ds_self_formed_front.py` — R152 : le front qu'une forte impulsion forme d'elle-même sur une ligne à diodes, avec un

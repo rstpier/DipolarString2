@@ -86,7 +86,9 @@ releases.
 > electron was examined (R153): one elastic, indivisible object per quantum, spread out when free and gathered into
 > a knot whose size is set by the energy of the interaction. It describes wave-particle duality and recovers the de
 > Broglie relation, but of twelve candidate numbers none differs from quantum mechanics without being already
-> excluded by a measurement. No new claim is made. See
+> excluded by a measurement. The same day the uniqueness theorem of the Johns node was re-derived (R154): it holds;
+> under the full symmetry of the cube the node is unique, while under rotations alone a one-parameter family of
+> handed nodes exists, less accurate and violating Gauss's law. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

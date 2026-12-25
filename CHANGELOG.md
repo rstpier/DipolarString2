@@ -179,6 +179,9 @@
 - 25 décembre, examen d'une image de l'électron (R153, critère écrit avant) : un quantum élastique,
   étalé ou ramassé selon l'énergie de l'interaction ; douze candidats à un nombre distinct de la
   mécanique quantique, aucun ne tient ; l'image décrit la dualité, sans prédiction propre
+- 25 décembre, relecture du manuscrit V2.9.2 et du théorème d'unicité du nœud de Johns (R154) : le
+  théorème tient ; unique sous la symétrie complète du cube ; sous les rotations seules, une famille
+  de nœuds à main existe, sans utilité trouvée
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

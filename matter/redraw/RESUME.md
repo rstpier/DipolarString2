@@ -1,7 +1,7 @@
-# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R153)
+# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R154)
 
 Tout ce qui suit est calculé par des scripts (`matter/scripts/`, `matter/redraw/`), chacun avec
-des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R153).
+des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R154).
 Verdicts : **dérivé** (sort des règles de la base sans nombre réglé), **conditionnel** (dépend
 d'une lecture non tranchée), **coïncidence** (nombre juste, sans mécanisme), **exclu**.
 
@@ -375,7 +375,9 @@ d'elle-même sur une ligne à diodes a bien un horizon, mais aucune des unités 
 issue CONDITIONNEL selon la règle écrite d'avance ; un front imposé de mêmes paramètres, lui, est lu par la même
 chaîne. Le chemin C reste de côté. R153 (25 décembre) : l'image d'un quantum élastique, étalé ou ramassé selon
 l'énergie de l'interaction, décrit la dualité mais ne donne aucun nombre propre : ses lectures littérales sont
-exclues par des mesures, les autres redonnent la mécanique quantique.
+exclues par des mesures, les autres redonnent la mécanique quantique. R154 (25 décembre) : relecture du
+théorème d'unicité du nœud de Johns ; il tient, unique sous la symétrie complète du cube ; sous les rotations
+seules il existe une famille de nœuds à main, moins précis et qui perdent la loi de Gauss.
 Mise à jour de la CD (13 décembre 2026), au vu de ce que le travail a établi. R142 : bilan. La
 page `MISE_A_JOUR_CD_2026-12-13.md`, à la racine, redit en un seul endroit ce que le modèle est devenu. L'image
 d'origine, le vide comme réseau de lignes accordées, est fermée par trois mesures : la maille (10¹⁵), le repère (2·10⁵),
@@ -576,11 +578,11 @@ Ce qui reste vraiment :
 
 ## 7. Fichiers
 
-- `matter/redraw/BASE.md` : les énoncés R1–R153 et leurs conséquences calculées, avec trois bilans
+- `matter/redraw/BASE.md` : les énoncés R1–R154 et leurs conséquences calculées, avec trois bilans
   (R20, R31, R49) et la passe de cohérence R71–R75.
 - `matter/redraw/*.py` : 118 scripts (tous PASS, sauf `ring_form_factor.py`, 4/5 : l'échec du critère de R100 est le résultat), un par étape ; `matter/scripts/` : la phase
   précédente (holonomie, Faddeev, impédance du proton, topologie) ; `matter/rebuild/` : la reconstruction de
-  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R153, trente scripts).
+  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R154, trente et un scripts).
 - `matter/OPEN_PROBLEMS.md`, `matter/CONSTRAINTS.md` : l'état des problèmes ouverts et des
   contraintes.
 - `matter/redraw/HADRONS.md` : le secteur hadronique consolidé (R109) : entrées, règles, chaîne,

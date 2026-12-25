@@ -4483,3 +4483,39 @@ auteurs ; plusieurs bornes sont citées de mémoire (raies de l'hydrogène, coll
 longueur de Compton sont des ordres de grandeur ; l'image ne fixe pas elle-même le choix entre ses lectures, et
 c'est pour cela qu'elle ne donne pas de nombre ; le critère n'a pas été déposé au dossier avant la recherche ;
 aucun spécialiste n'a relu cet examen.
+
+**R154 — Le nœud de Johns, la symétrie miroir et une famille de nœuds à main (relecture du 25 décembre 2026).**
+Question examinée : le théorème 4 du manuscrit V2.9.2 (unicité du nœud condensé symétrique de Johns, repris en
+R106) tient-il à la relecture, et sous quelles hypothèses exactement ? Script sans bibliothèque externe
+`matter/rebuild/ds_johns_node_family.py`, 56/56.
+*A. Le cadre.* Douze ports, six bras à deux polarisations, lignes égales, sans branches ajoutées. On cherche les
+matrices de diffusion réelles, orthogonales, compatibles avec la symétrie du cube. Les douze ports se rangent en
+quatre blocs de dimension 3 : champ électrique, champ magnétique, et deux blocs sans champ uniforme.
+*B. Avec les miroirs.* Sous le groupe complet du cube, 48 éléments, l'espace des matrices invariantes est de
+dimension 4 et toutes y sont symétriques : c'est la forme à quatre coefficients de la dérivation historique, dont
+les règles de couplage sont donc les symétries miroir. Il y a seize solutions, un signe par bloc ; la conservation
+de la charge et du flux en laisse quatre ; une seule propage à la vitesse 1/2 dans toutes les directions à la limite
+continue : le nœud de Johns. Aucune famille continue.
+*C. Sans les miroirs.* Le manuscrit n'écrit que les 24 rotations. L'espace invariant passe à la dimension 8, dont
+6 symétriques, et il reste deux familles à un angle. La famille dite de rotation est anisotrope (vitesses 0,707 et
+0,577 selon la direction). L'autre, S(θ) = U(θ/2) S_Johns U(θ/2)ᵀ, est symétrique, orthogonale, conserve charge et
+flux, et son image dans un miroir est S(−θ) : elle a une main. Tous ses membres sauf θ = π gardent la vitesse 1/2
+isotrope à la limite continue. Ils s'écartent de Johns à nombre d'onde q fini : les deux ondes, circulaires, se
+dédoublent, de demi-écart q²·tan(θ/2)/8·(1 − I₄/2) à l'ordre dominant, avec I₄ = 4(n_x²n_y² + n_y²n_z² + n_z²n_x²) ;
+un mode lent de pulsation q²·tan(θ/2)/8·I₄ apparaît hors des axes, par lequel la loi de Gauss est perdue ; les
+modes parasites passent de π à π ± θ.
+*D. Lecture.* Le théorème tient tel qu'énoncé : sa cinquième condition, l'absence de dédoublement des
+polarisations, exclut θ ≠ 0. Mais sous les seules rotations c'est elle qui fait tout le travail ; avec les miroirs
+elle devient inutile, l'isotropie à la limite continue suffisant. Le manuscrit attribue par ailleurs une main à la
+tresse et aucune au nœud : si une main est admise, seule cette cinquième condition écarte la famille.
+*E. Utilité.* Aucune trouvée. À dix mailles par longueur d'onde l'erreur de vitesse au pire vaut 0,57 % pour Johns
+et 8,45 % pour θ = 1 : elle passe du second au premier ordre. La perte de la loi de Gauss interdit l'emploi en
+simulation, et le dédoublement, anisotrope, ne représente pas un milieu chiral.
+**Verdict : le théorème tient ; sa portée est précisée.** Le nœud de Johns est unique sous la symétrie complète du
+cube avec la seule isotropie continue ; sous les rotations seules il existe une famille à main, écartée par
+l'absence de dédoublement. Pas de découverte : le nœud est de Johns (1987), et la relecture complète du manuscrit
+n'a relevé aucune physique nouvelle. Limites : la bibliographie de la méthode n'a pas pu être lue, les sites des
+revues n'étant pas joignables, si bien que rien ne dit si cette famille est déjà décrite ; les lois en q² sont un
+ajustement numérique à cinq chiffres, non une démonstration ; la matrice est comparée à celle du dossier, non à
+l'article de 1987 élément par élément ; parois, sources et maillage fini ne sont pas étudiés ; aucun spécialiste
+n'a relu ce calcul.
