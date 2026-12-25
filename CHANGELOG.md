@@ -176,6 +176,9 @@
   grille ni dans les compléments ; un front imposé de mêmes paramètres est lu par la même chaîne ;
   pas de découverte ; le chemin C reste de côté
 - 24 décembre : la page d'accueil du site s'ouvre sur l'état du jour
+- 25 décembre, examen d'une image de l'électron (R153, critère écrit avant) : un quantum élastique,
+  étalé ou ramassé selon l'énergie de l'interaction ; douze candidats à un nombre distinct de la
+  mécanique quantique, aucun ne tient ; l'image décrit la dualité, sans prédiction propre
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

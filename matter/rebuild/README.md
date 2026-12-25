@@ -11,6 +11,8 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision du 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_elastic_quantum.py` — R153 : l'image d'un quantum élastique, étalé ou ramassé selon l'énergie de l'interaction.
+  Douze candidats à un nombre distinct de la mécanique quantique : aucun ne tient. 10/10.
 - `ds_self_formed_front.py` — R152 : le front qu'une forte impulsion forme d'elle-même sur une ligne à diodes, avec un
   critère écrit avant le calcul et les pièces du calcul entier dans `R152/` (additif, code scellé, résultats,
   compléments). Le bord a un horizon ; aucune unité à pertes réalistes ne tient la loi de conversion ; issue

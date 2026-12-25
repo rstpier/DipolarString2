@@ -82,7 +82,11 @@ releases.
 > wave according to the known horizon law? The criterion was written beforehand and reviewed before any run. The
 > front does form and does have a horizon, but in none of the units with realistic losses does the law come out:
 > the outcome is CONDITIONAL by the rule written beforehand, while an imposed front with the same parameters is read
-> correctly by the same chain. The law is known physics; this is not a discovery. No new claim is made. See
+> correctly by the same chain. The law is known physics; this is not a discovery. On 25 December a picture of the
+> electron was examined (R153): one elastic, indivisible object per quantum, spread out when free and gathered into
+> a knot whose size is set by the energy of the interaction. It describes wave-particle duality and recovers the de
+> Broglie relation, but of twelve candidate numbers none differs from quantum mechanics without being already
+> excluded by a measurement. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

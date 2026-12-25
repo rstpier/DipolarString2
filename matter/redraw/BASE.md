@@ -4440,3 +4440,46 @@ sur aucune unité des grilles, la règle ne rejouant que les unités tenues ou m
 tiennent à moins de 1 % d'un seuil ; aucune pièce réelle n'est modélisée (tolérances, résistance en continu des
 bobines, pertes des diodes, charge de la prise) ; le script du dossier ne refait qu'un sous-ensemble, le calcul
 entier demandant le code de `matter/rebuild/R152/code/` ; aucun spécialiste n'a relu ce calcul.
+
+**R153 — Un quantum élastique, étalé ou ramassé selon l'énergie de l'interaction (examen du 25 décembre 2026).**
+Image examinée : l'électron serait un objet élastique indivisible, un par quantum, détendu au repos. Sans
+interaction il s'étale et vibre, selon un profil décroissant ; frappé par une énergie, il se ramasse à cet endroit
+en un nœud d'autant plus petit que l'énergie est grande, puis se détend. L'intrication serait un seul objet à
+plusieurs bouts. Idée associée : l'électron « clignote ». Question : cette image donne-t-elle un nombre mesurable
+qui diffère de la mécanique quantique sans être déjà exclu ? Script `matter/rebuild/ds_elastic_quantum.py`, 10/10.
+*A. Le critère, écrit avant la recherche.* Un candidat compte s'il découle de l'image sans paramètre libre ajouté,
+s'il diffère de la prédiction admise d'une quantité calculable, s'il n'est exclu par aucune borne publiée et si une
+expérience réaliste peut l'atteindre. Attendu écrit d'avance : aucun.
+*B. Ce que l'image retrouve.* Un seul objet à deux régimes décrit la dualité onde-particule. Une taille de nœud
+égale à ħc/E est la relation de de Broglie : à 1 TeV elle vaut 2,0·10⁻¹⁹ m, sous la borne de 3,2·10⁻¹⁹ m sur le
+rayon de l'électron (arXiv:2209.13084), et elle n'a pas d'échelle propre où chercher un écart. Si la chance du
+nouage en un lieu suit l'énergie de vibration présente, elle va comme le carré de l'amplitude : c'est la règle de
+Born, posée ici et non déduite. Un objet unique à plusieurs bouts est la fonction d'onde commune.
+*C. Ce que les mesures excluent.* Douze lignes examinées, aucune ne tient ; six lectures littérales sont exclues,
+les autres sont identiques à la théorie admise ou non calculables. Nœud de taille fixe à la longueur de Compton
+réduite, 3,86·10⁻¹³ m, pris comme rayon de charge : exclu d'un facteur 1,2·10⁶. Nœud qui se défait seul en
+dissipant de l'énergie : c'est une réduction spontanée, exclue de très loin à cette longueur par l'absence de
+rayonnement spontané (arXiv:2202.01343, extrapolation). Étalement pris pour une densité de charge réelle :
+l'électron de l'hydrogène se repousserait lui-même, de 8,5 eV. Deux étalements accordés à la source : plafond de
+2 au test de Bell, pour 2,42 ± 0,20 mesuré sans échappatoire (arXiv:1508.05949) et 2,83 attendu. Rassemblement de
+proche en proche, à la vitesse de la lumière au plus : deux détecteurs à 10 m, simultanés à 1 ns, donnent
+(2,3 ± 1,2)·10⁻⁷ coïncidences pour 1,86·10⁻⁴ sans coordination (arXiv:1204.1712), soit une coordination à plus de
+33 c. Variante où un morceau partiel ne déclenche rien et où la détection attend le quantum entier : elle évite
+les doubles détections et prédit un retard, étendue divisée par c ; des photons longs de 87 à 108 m sont détectés
+tout au long du paquet et non à sa fin, avec une résolution de 0,05 à 0,12 µs pour un retard prédit jusqu'à
+0,29 µs (arXiv:quant-ph/0512023) ; et la frappe simultanée de deux détecteurs ne fait perdre aucune détection
+(rapport 1,06).
+*D. Ce qui reste ouvert, hors de l'image.* Une expérience de canalisation d'électrons dans le silicium (Found. Phys.
+38, 659 (2008)) rapporte un creux de 8 % à 80,874 MeV, là où le pas des atomes s'accorde à l'horloge de de Broglie,
+1,24·10²⁰ Hz ; le script redonne 80,88 MeV/c. Aucune confirmation publiée n'a été trouvée, et deux analyses
+demandent une fréquence double (arXiv:1409.0888, arXiv:1403.4580). L'image n'en donne ni la profondeur ni la
+fréquence.
+**Verdict : aucun nombre propre.** Lue au pied de la lettre, chaque brique donne un nombre déjà exclu ; lue de
+façon à survivre aux mesures, elle redonne la mécanique quantique. L'image vaut comme description de la dualité,
+non comme modèle concurrent ; pas de découverte. Limites : pour deux voies écartées, l'expérience de 2012 ne
+tranche pas le retard, ses origines de temps n'étant pas étalonnées, et l'article de 2019 qui fait ce test (Sci.
+Rep., DOI 10.1038/s41598-019-48387-8) n'a pas pu être lu ; l'article de 2008 n'est connu que par un résumé de ses
+auteurs ; plusieurs bornes sont citées de mémoire (raies de l'hydrogène, collisions) ; les extrapolations à la
+longueur de Compton sont des ordres de grandeur ; l'image ne fixe pas elle-même le choix entre ses lectures, et
+c'est pour cela qu'elle ne donne pas de nombre ; le critère n'a pas été déposé au dossier avant la recherche ;
+aucun spécialiste n'a relu cet examen.
